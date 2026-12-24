@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8">
@@ -20,12 +20,85 @@
       height: 220px;
       margin: 0 auto;
       position: relative;
+      overflow: hidden;
+      box-sizing: border-box;
+      color: #fff;
+      background: #0a0a12;
+    }
+
+    /* 背景圖：緩慢縮放＋左右漂移，像活的一樣 */
+    .bg {
+      position: absolute;
+      top: -6%;
+      left: -6%;
+      width: 112%;
+      height: 112%;
       background-image: url('https://img.ewaiyou.com/product/14821289511388835542.jpg');
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      box-sizing: border-box;
-      color: #fff;
+      animation: bgDrift 24s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+    @keyframes bgDrift {
+      0%   { transform: scale(1) translateX(0); }
+      50%  { transform: scale(1.08) translateX(-10px); }
+      100% { transform: scale(1.04) translateX(10px); }
+    }
+
+    /* 流光漸層：火光色澤緩慢掃過 */
+    .glow {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(115deg,
+        rgba(0,0,0,0.55) 0%,
+        rgba(120,30,0,0.18) 35%,
+        rgba(255,140,0,0.10) 50%,
+        rgba(0,0,0,0.55) 75%,
+        rgba(40,0,60,0.30) 100%);
+      background-size: 220% 220%;
+      animation: glowFlow 14s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    @keyframes glowFlow {
+      0%   { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    /* 底部火星：CSS 粒子往上飄 */
+    .embers {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .embers span {
+      position: absolute;
+      bottom: -6px;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #ffb347;
+      box-shadow: 0 0 6px 2px rgba(255,140,0,0.8);
+      opacity: 0;
+      animation: emberRise linear infinite;
+    }
+    .embers span:nth-child(1)  { left: 8%;  animation-duration: 7s;  animation-delay: 0s; }
+    .embers span:nth-child(2)  { left: 18%; animation-duration: 9s;  animation-delay: 2s; width: 2px; height: 2px; }
+    .embers span:nth-child(3)  { left: 30%; animation-duration: 6s;  animation-delay: 1s; }
+    .embers span:nth-child(4)  { left: 42%; animation-duration: 10s; animation-delay: 3s; width: 2px; height: 2px; }
+    .embers span:nth-child(5)  { left: 55%; animation-duration: 8s;  animation-delay: 0.5s; }
+    .embers span:nth-child(6)  { left: 66%; animation-duration: 7.5s; animation-delay: 4s; width: 2px; height: 2px; }
+    .embers span:nth-child(7)  { left: 76%; animation-duration: 9.5s; animation-delay: 1.5s; }
+    .embers span:nth-child(8)  { left: 86%; animation-duration: 6.5s; animation-delay: 2.5s; }
+    .embers span:nth-child(9)  { left: 93%; animation-duration: 11s; animation-delay: 5s; width: 2px; height: 2px; }
+    .embers span:nth-child(10) { left: 48%; animation-duration: 8.5s; animation-delay: 6s; }
+    @keyframes emberRise {
+      0%   { transform: translateY(0) translateX(0); opacity: 0; }
+      10%  { opacity: 0.9; }
+      60%  { opacity: 0.6; }
+      100% { transform: translateY(-225px) translateX(18px); opacity: 0; }
     }
 
     .qr {
@@ -36,13 +109,21 @@
       font-size: 12px;
       color: #fff;
       text-shadow: 1px 1px 2px #000;
+      z-index: 3;
     }
 
     .qr img {
       width: 80px;
       height: 80px;
-      border: 1px solid #888;
+      border: 1px solid #c9a227;
+      border-radius: 4px;
       margin-bottom: 4px;
+      background: #fff;
+      animation: qrGlow 3s ease-in-out infinite alternate;
+    }
+    @keyframes qrGlow {
+      0%   { box-shadow: 0 0 4px rgba(201,162,39,0.35); }
+      100% { box-shadow: 0 0 14px rgba(255,180,0,0.85); }
     }
 
     .content {
@@ -51,9 +132,12 @@
       left: 120px;
       right: 15px;
       bottom: 15px;
-      background-color: rgba(0, 0, 0, 0.5);
+      background-color: rgba(0, 0, 0, 0.52);
+      border: 1px solid rgba(201,162,39,0.35);
+      border-radius: 8px;
       padding: 12px 18px;
       box-sizing: border-box;
+      z-index: 3;
     }
 
     .content h3 {
@@ -65,7 +149,7 @@
 
     .content ul {
       list-style-type: none;
-      padding-left: 20px;
+      padding-left: 4px;
       margin: 0;
     }
 
@@ -78,15 +162,28 @@
       text-decoration: none;
       font-weight: bold;
       text-shadow: 1px 1px 1px #000;
+      transition: text-shadow 0.25s ease, letter-spacing 0.25s ease;
     }
 
     .content a:hover {
       color: #ffcc00;
+      letter-spacing: 1px;
+    }
+
+    .link-site { color: #5ea3d8; animation: linkPulse 2.6s ease-in-out infinite alternate; }
+    .link-money { color: #e0bc2e; animation: linkPulse 2.6s ease-in-out 1.3s infinite alternate; }
+    @keyframes linkPulse {
+      0%   { text-shadow: 1px 1px 1px #000, 0 0 2px rgba(255,200,0,0.2); }
+      100% { text-shadow: 1px 1px 1px #000, 0 0 12px rgba(255,200,0,0.85); }
     }
   </style>
 </head>
 <body>
   <div class="container">
+    <div class="bg"></div>
+    <div class="glow"></div>
+    <div class="embers"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
     <!-- QR 區塊 -->
     <div class="qr">
       <img src="https://11.cami.yesing.com/others/operator_pic/tn00423179/ZTk3M2E2NGNlMDk4Nzc4YmI3MzI3ZmU1N2Q4YTYwN2JlOTgxY2JkMw.jpg" alt="LINE QR">
@@ -100,19 +197,8 @@
         <li><span style="color:#00FF7F;">▲遊戲持續改版更新，建議每日登入時『手動更新』，確保遊戲與內容無誤。</span></li>
         <li><span style="color:#00FF7F;">▲請多加留意官網更新介紹，也會不定時往上發佈時效性:『兌換碼』。</span></li>
         <li><span style="color:#00FF7F;">▲新手創角登入後，輸入:VIP666、VIP888可獲得新手大禮包，千萬別錯過。</span></li>
-<li>
-  <a href="https://bravo560317.github.io/web/server.html" target="_blank" style="font-size: 24px;">
-    <li><span style="color:#3f7cb4;">點擊進入【戰天堂官網】</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://bravo560317.github.io/web/money4.html" target="_blank" style="font-size: 24px;">
-    <span style="color:#c4a51b;">點擊進入【自動贊助系統】</span>
-  </a>
-</li>
-
-
+        <li><a href="https://bravo560317.github.io/web/server.html" target="_blank" style="font-size: 24px;"><span class="link-site">點擊進入【戰天堂官網】</span></a></li>
+        <li><a href="https://bravo560317.github.io/web/money4.html" target="_blank" style="font-size: 24px;"><span class="link-money">點擊進入【自動贊助系統】</span></a></li>
       </ul>
     </div>
   </div>
