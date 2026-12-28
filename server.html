@@ -2649,7 +2649,8 @@
           : ` <span style="font-size:12px; color:#aaa;">(安定:${safeVal})</span>`;
       }
 
-      html += `<div class="bullet" style="margin-bottom:10px;"><table style="width:100%; table-layout:fixed;"><tr><td style="width:40%; color:var(--accent-cyan); font-weight:bold;">${w.name}${safeText}</td><td style="width:60%;">${jobs}</td></tr><tr><td style="width:40%;">傷害 ${w.small} / ${w.large}</td><td style="width:60%; color:#00e5ff; font-weight:bold;">${effects}</td></tr></table></div>`;
+      const wIcon = w.gfx ? `<img src="aaa/item/${w.gfx}.png" alt="" loading="lazy" style="width:40px;height:40px;object-fit:contain;vertical-align:middle;margin-right:8px;" onerror="this.onerror=function(){this.style.display='none'};this.src='aaa/item/${w.gfx}.gif'">` : "";
+      html += `<div class="bullet" style="margin-bottom:10px;"><table style="width:100%; table-layout:fixed;"><tr><td style="width:40%; color:var(--accent-cyan); font-weight:bold;">${wIcon}${w.name}${safeText}</td><td style="width:60%;">${jobs}</td></tr><tr><td style="width:40%;">傷害 ${w.small} / ${w.large}</td><td style="width:60%; color:#00e5ff; font-weight:bold;">${effects}</td></tr></table></div>`;
     });
 
     const wc = document.getElementById("weapon-container");
@@ -2736,7 +2737,8 @@
           : ` <span style="font-size:12px; color:#aaa;">(安定:${safeVal})</span>`;
       }
 
-      html += `<div class="bullet" style="margin-bottom:10px;"><table style="width:100%; table-layout:fixed;"><tr><td style="width:40%; color:var(--accent-cyan); font-weight:bold;">${a.name}${safeText}</td><td style="width:60%;">${jobs}</td></tr><tr><td style="width:40%;">AC ${a.ac}</td><td style="width:60%; color:#00e5ff; font-weight:bold;">${effects}</td></tr></table></div>`;
+      const aIcon = a.gfx ? `<img src="aaa/item/${a.gfx}.png" alt="" loading="lazy" style="width:40px;height:40px;object-fit:contain;vertical-align:middle;margin-right:8px;" onerror="this.onerror=function(){this.style.display='none'};this.src='aaa/item/${a.gfx}.gif'">` : "";
+      html += `<div class="bullet" style="margin-bottom:10px;"><table style="width:100%; table-layout:fixed;"><tr><td style="width:40%; color:var(--accent-cyan); font-weight:bold;">${aIcon}${a.name}${safeText}</td><td style="width:60%;">${jobs}</td></tr><tr><td style="width:40%;">AC ${a.ac}</td><td style="width:60%; color:#00e5ff; font-weight:bold;">${effects}</td></tr></table></div>`;
     });
 
     const ac = document.getElementById("armor-container");

@@ -1164,17 +1164,30 @@ function setupGear(opts){
   }
   render();
 }
-var weaponTypeOrder=Object.keys(WEAPON_TYPES).filter(function(t){return DATA.weapons.some(function(w){return w.type===t})});
-setupGear({
-  grid:"weaponGrid",empty:"weaponEmpty",count:"weaponCount",search:"weaponSearch",types:"weaponTypes",jobs:"weaponJobs",
-  items:DATA.weapons,typeNames:WEAPON_TYPES,typeOrder:weaponTypeOrder,
-  card:function(w){return gearCard(w,WEAPON_TYPES[w.type]||w.type,"傷害 "+w.small+" / "+w.large+"（小型 / 大型）")}
-});
-var armorTypeOrder=Object.keys(ARMOR_TYPES).filter(function(t){return DATA.armors.some(function(a){return a.type===t})});
-setupGear({
-  grid:"armorGrid",empty:"armorEmpty",count:"armorCount",search:"armorSearch",types:"armorTypes",jobs:"armorJobs",
-  items:DATA.armors,typeNames:ARMOR_TYPES,typeOrder:armorTypeOrder,
-  card:function(a){return gearCard(a,ARMOR_TYPES[a.type]||a.type,"AC "+a.ac)}
+function initGear(){
+  var weaponTypeOrder=Object.keys(WEAPON_TYPES).filter(function(t){return DATA.weapons.some(function(w){return w.type===t})});
+  setupGear({
+    grid:"weaponGrid",empty:"weaponEmpty",count:"weaponCount",search:"weaponSearch",types:"weaponTypes",jobs:"weaponJobs",
+    items:DATA.weapons,typeNames:WEAPON_TYPES,typeOrder:weaponTypeOrder,
+    card:function(w){return gearCard(w,WEAPON_TYPES[w.type]||w.type,"傷害 "+w.small+" / "+w.large+"（小型 / 大型）")}
+  });
+  var armorTypeOrder=Object.keys(ARMOR_TYPES).filter(function(t){return DATA.armors.some(function(a){return a.type===t})});
+  setupGear({
+    grid:"armorGrid",empty:"armorEmpty",count:"armorCount",search:"armorSearch",types:"armorTypes",jobs:"armorJobs",
+    items:DATA.armors,typeNames:ARMOR_TYPES,typeOrder:armorTypeOrder,
+    card:function(a){return gearCard(a,ARMOR_TYPES[a.type]||a.type,"AC "+a.ac)}
+  });
+}
+/* 優先讀 weapon.json / armor.json（含 gfx 才採用，舊版 json 不蓋掉內建圖片資料）；
+   之後只要重新匯出 json 推上來，武器防具與圖片自動更新，不用改這一頁。 */
+Promise.all([
+  fetch("weapon.json",{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return null}),
+  fetch("armor.json",{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return null})
+]).then(function(res){
+  var weapons=res[0],armors=res[1];
+  if(Array.isArray(weapons)&&weapons.length&&weapons.every(function(w){return "gfx" in w}))DATA.weapons=weapons;
+  if(Array.isArray(armors)&&armors.length&&armors.every(function(a){return "gfx" in a}))DATA.armors=armors;
+  initGear();
 });
 
 /* drop search */
