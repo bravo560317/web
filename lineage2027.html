@@ -159,6 +159,11 @@ details.acc .acc-body{padding:4px 24px 24px;color:var(--muted)}
 .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .guide-nav a{background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:800;font-size:.92rem;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
 .guide-nav a:hover{border-color:var(--teal);color:var(--teal-d)}
+.guide-nav a.active{background:var(--teal);border-color:var(--teal);color:#fff}
+.js #guide details.acc{display:none}
+.js #guide details.acc.active{display:block}
+#guide details.acc>summary{cursor:default}
+#guide details.acc>summary::after{content:""}
 .fn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .fn{background:var(--surface2);border-radius:14px;padding:14px 16px}
 .fn b{color:var(--ink);display:block;margin-bottom:2px}
@@ -462,17 +467,17 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
 </section>
 
 <section class="sec wrap tab-panel" data-panel="guide" id="guide">
-  <div class="sec-head"><div class="en">Game Guide</div><h2>遊戲介紹</h2><p>新手先記住四件事：領禮包碼、選職業、跟主線任務、用說話卷軸。傳送注意防禦值，每日與活動時間、離線收益、寵物與卡片養成，下面一次看懂。</p></div>
-  <div class="guide-nav">
-    <a href="#g-tutorial">遊戲教程</a><a href="#g-basic">基本設定</a><a href="#g-offline">離線收益</a><a href="#g-enhance">武防強化</a><a href="#g-pet">寵物介紹</a><a href="#g-peteq">寵物裝備</a><a href="#g-card">卡片介紹</a><a href="#g-month">月卡介紹</a><a href="#g-scroll">說話卷軸</a><a href="#g-gamble">博弈介紹</a><a href="#g-festival">節日獎勵</a><a href="#g-main">主線任務</a><a href="#g-stage">關卡任務</a><a href="#g-affix">附加詞條</a><a href="#g-faction">陣營積分</a><a href="#g-pattern">紋樣系統</a><a href="#g-boss">殺王系統</a><a href="#g-title">稱號加成</a><a href="#g-treasure">寶區介紹</a><a href="#g-dummy">假人淘寶</a><a href="#g-petbook">寵物圖鑑</a><a href="#g-highpet">高寵系統</a><a href="#g-gem">寶石凹槽</a><a href="#g-lottery">在線抽獎</a><a href="#g-attr">屬性卷軸</a>
+  <div class="sec-head"><div class="en">Game Guide</div><h2>遊戲介紹</h2><p>新手先記住四件事：領禮包碼、選職業、跟主線任務、用說話卷軸。傳送注意防禦值，每日與活動時間、離線收益、寵物與卡片養成，點下面分頁一次看一項。</p></div>
+  <div class="guide-nav" role="tablist" aria-label="遊戲介紹分頁">
+    <a href="#g-tutorial" data-guide="g-tutorial" role="tab" aria-selected="false">遊戲教程</a><a href="#g-basic" data-guide="g-basic" role="tab" aria-selected="false">基本設定</a><a href="#g-offline" data-guide="g-offline" role="tab" aria-selected="false">離線收益</a><a href="#g-enhance" data-guide="g-enhance" role="tab" aria-selected="false">武防強化</a><a href="#g-pet" data-guide="g-pet" role="tab" aria-selected="false">寵物介紹</a><a href="#g-peteq" data-guide="g-peteq" role="tab" aria-selected="false">寵物裝備</a><a href="#g-card" data-guide="g-card" role="tab" aria-selected="false">卡片介紹</a><a href="#g-month" data-guide="g-month" role="tab" aria-selected="false">月卡介紹</a><a href="#g-scroll" data-guide="g-scroll" role="tab" aria-selected="false">說話卷軸</a><a href="#g-gamble" data-guide="g-gamble" role="tab" aria-selected="false">博弈介紹</a><a href="#g-festival" data-guide="g-festival" role="tab" aria-selected="false">節日獎勵</a><a href="#g-main" data-guide="g-main" role="tab" aria-selected="false">主線任務</a><a href="#g-stage" data-guide="g-stage" role="tab" aria-selected="false">關卡任務</a><a href="#g-affix" data-guide="g-affix" role="tab" aria-selected="false">附加詞條</a><a href="#g-faction" data-guide="g-faction" role="tab" aria-selected="false">陣營積分</a><a href="#g-pattern" data-guide="g-pattern" role="tab" aria-selected="false">紋樣系統</a><a href="#g-boss" data-guide="g-boss" role="tab" aria-selected="false">殺王系統</a><a href="#g-title" data-guide="g-title" role="tab" aria-selected="false">稱號加成</a><a href="#g-treasure" data-guide="g-treasure" role="tab" aria-selected="false">寶區介紹</a><a href="#g-dummy" data-guide="g-dummy" role="tab" aria-selected="false">假人淘寶</a><a href="#g-petbook" data-guide="g-petbook" role="tab" aria-selected="false">寵物圖鑑</a><a href="#g-highpet" data-guide="g-highpet" role="tab" aria-selected="false">高寵系統</a><a href="#g-gem" data-guide="g-gem" role="tab" aria-selected="false">寶石凹槽</a><a href="#g-lottery" data-guide="g-lottery" role="tab" aria-selected="false">在線抽獎</a><a href="#g-attr" data-guide="g-attr" role="tab" aria-selected="false">屬性卷軸</a>
   </div>
 
-  <details class="acc" id="g-tutorial"><summary>遊戲教程</summary><div class="acc-body">
+  <details class="acc guide-panel active" id="g-tutorial" role="tabpanel" open><summary>遊戲教程</summary><div class="acc-body">
     <p>新手先看這張<strong>簡易攻略</strong>：領禮包碼、選職業、跟主線任務、說話卷軸功能、傳送防禦值、每日與活動時間、離線收益、寵物與卡片養成，一次看懂。</p>
     <img src="aaa/簡易攻略.jpg" alt="戰天堂簡易攻略" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;">
   </div></details>
 
-  <details class="acc" id="g-basic" open><summary>基本設定</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-basic" role="tabpanel"><summary>基本設定</summary><div class="acc-body">
     <img class="acc-img" src="aaa/戰天堂.jpg" alt="戰天堂" loading="lazy">
     <div class="tagrow">
       <span class="tag">經驗倍率 <b>600 倍</b></span><span class="tag">掉寶 / 金幣 <b>1 倍 / 1 倍</b></span>
@@ -496,7 +501,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-offline"><summary>離線收益 — 人不在，經驗照領</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-offline" role="tabpanel"><summary>離線收益 — 人不在，經驗照領</summary><div class="acc-body">
     <img class="acc-img" src="aaa/離線收益.png" alt="離線收益" loading="lazy">
     <p>角色等級達 <strong>45 級（含）以上</strong>，離線或斷線即自動計算離線時間，重新登入瞬間結算：經驗直接發放至角色身上並於聊天視窗顯示明細；道具自動存入<strong>個人倉庫</strong>，免擔心背包滿格或負重（除天幣外獲得的道具皆為綁定，避免多開分身刷）。領取方式：登入後前往各大村莊找「倉庫管理員」開啟個人倉庫即可查看並取出。</p>
     <div class="grid2" style="margin-bottom:16px">
@@ -517,7 +522,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-enhance"><summary>武防強化加成</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-enhance" role="tabpanel"><summary>武防強化加成</summary><div class="acc-body">
     <img class="acc-img" src="aaa/武防加成.png" alt="武防強化加成" loading="lazy">
     <p>武器強化等級達到 <strong>+7 以上</strong>時，可獲得額外攻擊力加成；防具達到安全強化值以上（過 1 至過 10）時，可依序獲得數值加成。武器／防具加成會直接顯示在裝備上。</p>
     <div class="grid2">
@@ -554,7 +559,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-pet"><summary>寵物介紹 — 野怪都能變夥伴</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-pet" role="tabpanel"><summary>寵物介紹 — 野怪都能變夥伴</summary><div class="acc-body">
     <img class="acc-img" src="aaa/114.jpg" alt="寵物介紹" loading="lazy">
     <p>遊戲中所有可見怪物皆可捕捉（自創怪與 BOSS 除外）。使用「<strong>漂浮之眼肉</strong>」，怪物血量需<strong>低於 50%</strong>才可捕捉，血量壓得越低成功率越高；成功率範圍 <strong>0.01% ~ 30%</strong>（依血量動態計算），20 級以下正常機率，20 級以上每提升 5 級成功率減半。漂浮之眼肉使用後無論成功與否皆會消耗，系統訊息會顯示當下成功率。</p>
     <div class="tagrow">
@@ -590,7 +595,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-peteq"><summary>寵物裝備</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-peteq" role="tabpanel"><summary>寵物裝備</summary><div class="acc-body">
     <img class="acc-img" src="aaa/114.jpg" alt="寵物裝備" loading="lazy">
     <div class="grid2">
       <div><p><strong>寵物武器系列（Lv.1 ~ Lv.10）</strong></p>
@@ -620,7 +625,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-card"><summary>卡片介紹 — 變身與娃娃</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-card" role="tabpanel"><summary>卡片介紹 — 變身與娃娃</summary><div class="acc-body">
     <img class="acc-img" src="aaa/展示商店.png" alt="卡片介紹" loading="lazy">
     <dl class="kv">
       <dt>能力加成</dt><dd>玩家可透過說話卷軸選項中「商店 → 展示商店」查看適合自己的娃娃與變身。</dd>
@@ -629,7 +634,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-month"><summary>月卡介紹（30 天）</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-month" role="tabpanel"><summary>月卡介紹（30 天）</summary><div class="acc-body">
     <img class="acc-img" src="aaa/月卡.png" alt="月卡介紹" loading="lazy">
     <p>月卡時間可持續疊加。</p>
     <dl class="kv">
@@ -644,7 +649,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-scroll"><summary>說話卷軸 — 一站搞定</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-scroll" role="tabpanel"><summary>說話卷軸 — 一站搞定</summary><div class="acc-body">
     <img class="acc-img" src="aaa/說話卷軸.png" alt="說話卷軸" loading="lazy">
     <p>多功能卷軸，可處理絕大多數的功能需求，不用跑遍全地圖。</p>
     <div class="fn-grid">
@@ -674,7 +679,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-gamble"><summary>博弈介紹</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-gamble" role="tabpanel"><summary>博弈介紹</summary><div class="acc-body">
     <img class="acc-img" src="aaa/博弈介紹.jpg" alt="博弈介紹" loading="lazy">
     <p>開啟說話卷軸【獨創博弈】就能玩，不用找 NPC，隨開隨玩；瞬移或走遠也不影響牌局。用<strong>金幣賭贊助幣</strong>，下注無上限，膽大心細、見好就收。</p>
     <dl class="kv">
@@ -689,7 +694,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     <div class="note">博弈有輸有贏，請量力而為。實際下注金額與賠率以遊戲內對話顯示為準。</div>
   </div></details>
 
-  <details class="acc" id="g-festival"><summary>節日獎勵</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-festival" role="tabpanel"><summary>節日獎勵</summary><div class="acc-body">
     <img class="acc-img" src="aaa/節日獎勵.jpg" alt="節日獎勵" loading="lazy">
     <p>台灣國定假日當天，<strong>在線玩家循環發送節日禮包</strong>，不用申請、不用找 NPC，在線就有機會拿到。每次發送隨機抽一樣獎勵，節日上線一起同樂。</p>
     <p><strong>節日時間</strong></p>
@@ -714,19 +719,19 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     <p>節日當天在線玩家循環發送，實際發送與獎勵內容以遊戲內為準。</p>
   </div></details>
 
-  <details class="acc" id="g-main"><summary>主線任務（共 90 關）</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-main" role="tabpanel"><summary>主線任務（共 90 關）</summary><div class="acc-body">
     <img class="acc-img" src="aaa/主線任務.jpg" alt="主線任務" loading="lazy">
     <p>主線任務是遊戲的重要進度，帶領玩家探索城鎮、地牢與世界秘境。完成主線任務可以獲得大量經驗、金幣、專屬道具與變身卡，並解鎖更多遊戲內容。</p>
     <div class="quest-list"><div class="quest"><span class="no">1</span><span class="who">哥布林</span><span class="cond">(1/30)</span><span class="rw">金幣(5000)、 普通變身卡[任選]</span></div><div class="quest"><span class="no">2</span><span class="who">妖魔</span><span class="cond">(1/30)</span><span class="rw">金幣(10000)</span></div><div class="quest"><span class="no">3</span><span class="who">地靈</span><span class="cond">(1/35)</span><span class="rw">金幣(15000)</span></div><div class="quest"><span class="no">4</span><span class="who">妖魔弓箭手</span><span class="cond">(1/35)</span><span class="rw">金幣(20000)</span></div><div class="quest"><span class="no">5</span><span class="who">侏儒</span><span class="cond">(1/40)</span><span class="rw">金幣(25000)、 對盔甲施法卷軸</span></div><div class="quest"><span class="no">6</span><span class="who">人形殭屍</span><span class="cond">(1/40)</span><span class="rw">金幣(30000)</span></div><div class="quest"><span class="no">7</span><span class="who">妖魔鬥士</span><span class="cond">(1/45)</span><span class="rw">金幣(35000)</span></div><div class="quest"><span class="no">8</span><span class="who">冰原狼人</span><span class="cond">(1/45)</span><span class="rw">金幣(40000)、 普通娃娃卡[任選]</span></div><div class="quest"><span class="no">9</span><span class="who">奇岩 安普</span><span class="cond">(1/50)</span><span class="rw">金幣(45000)</span></div><div class="quest"><span class="no">10</span><span class="who">侏儒戰士</span><span class="cond">(1/50)</span><span class="rw">金幣(50000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">11</span><span class="who">羅孚妖魔</span><span class="cond">(1/55)</span><span class="rw">金幣(55000)</span></div><div class="quest"><span class="no">12</span><span class="who">甘地妖魔</span><span class="cond">(1/55)</span><span class="rw">金幣(60000)</span></div><div class="quest"><span class="no">13</span><span class="who">骷髏</span><span class="cond">(1/60)</span><span class="rw">金幣(65000)</span></div><div class="quest"><span class="no">14</span><span class="who">骷髏弓箭手</span><span class="cond">(1/60)</span><span class="rw">金幣(70000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">15</span><span class="who">妖魔法師</span><span class="cond">(1/65)</span><span class="rw">金幣(75000)</span></div><div class="quest"><span class="no">16</span><span class="who">蘑菇</span><span class="cond">(1/65)</span><span class="rw">金幣(80000)、 高級變身卡[任選]</span></div><div class="quest"><span class="no">17</span><span class="who">骷髏斧手</span><span class="cond">(1/70)</span><span class="rw">金幣(85000)</span></div><div class="quest"><span class="no">18</span><span class="who">骷髏槍兵</span><span class="cond">(1/70)</span><span class="rw">金幣(90000)</span></div><div class="quest"><span class="no">19</span><span class="who">巨蟻</span><span class="cond">(1/75)</span><span class="rw">金幣(95000)</span></div><div class="quest"><span class="no">20</span><span class="who">哈柏哥布林</span><span class="cond">(1/75)</span><span class="rw">金幣(100000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">21</span><span class="who">蜥蜴人</span><span class="cond">(1/80)</span><span class="rw">金幣(105000)</span></div><div class="quest"><span class="no">22</span><span class="who">都達瑪拉妖魔</span><span class="cond">(1/80)</span><span class="rw">金幣(110000)、 高級娃娃卡[任選]</span></div><div class="quest"><span class="no">23</span><span class="who">妖魔殭屍</span><span class="cond">(1/85)</span><span class="rw">金幣(115000)</span></div><div class="quest"><span class="no">24</span><span class="who">狼人</span><span class="cond">(1/85)</span><span class="rw">金幣(120000)</span></div><div class="quest"><span class="no">25</span><span class="who">夏洛伯</span><span class="cond">(1/90)</span><span class="rw">金幣(125000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">26</span><span class="who">黑騎士</span><span class="cond">(1/90)</span><span class="rw">金幣(130000)</span></div><div class="quest"><span class="no">27</span><span class="who">食屍鬼</span><span class="cond">(1/95)</span><span class="rw">金幣(135000)、 稀有變身卡[任選]</span></div><div class="quest"><span class="no">28</span><span class="who">阿吐巴妖魔</span><span class="cond">(1/95)</span><span class="rw">金幣(140000)</span></div><div class="quest"><span class="no">29</span><span class="who">史巴托</span><span class="cond">(1/100)</span><span class="rw">金幣(145000)</span></div><div class="quest"><span class="no">30</span><span class="who">萊肯</span><span class="cond">(1/100)</span><span class="rw">金幣(150000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">31</span><span class="who">地獄犬</span><span class="cond">(1/105)</span><span class="rw">金幣(155000)</span></div><div class="quest"><span class="no">32</span><span class="who">那魯加妖魔</span><span class="cond">(1/105)</span><span class="rw">金幣(160000)</span></div><div class="quest"><span class="no">33</span><span class="who">巨大兵蟻</span><span class="cond">(1/110)</span><span class="rw">金幣(165000)</span></div><div class="quest"><span class="no">34</span><span class="who">高侖石頭怪</span><span class="cond">(1/110)</span><span class="rw">金幣(170000)</span></div><div class="quest"><span class="no">35</span><span class="who">楊果里恩</span><span class="cond">(1/115)</span><span class="rw">金幣(175000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">36</span><span class="who">卡司特</span><span class="cond">(1/115)</span><span class="rw">金幣(180000)</span></div><div class="quest"><span class="no">37</span><span class="who">哈維</span><span class="cond">(1/120)</span><span class="rw">金幣(185000)、 稀有娃娃卡[任選]</span></div><div class="quest"><span class="no">38</span><span class="who">歐熊</span><span class="cond">(1/120)</span><span class="rw">金幣(190000)</span></div><div class="quest"><span class="no">39</span><span class="who">食人妖精</span><span class="cond">(1/125)</span><span class="rw">金幣(195000)</span></div><div class="quest"><span class="no">40</span><span class="who">長者</span><span class="cond">(1/125)</span><span class="rw">金幣(200000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">41</span><span class="who">多羅</span><span class="cond">(1/130)</span><span class="rw">金幣(205000)</span></div><div class="quest"><span class="no">42</span><span class="who">強盜(劍)</span><span class="cond">(1/130)</span><span class="rw">金幣(210000)</span></div><div class="quest"><span class="no">43</span><span class="who">卡司特王</span><span class="cond">(1/135)</span><span class="rw">金幣(215000)</span></div><div class="quest"><span class="no">44</span><span class="who">強盜(槌)</span><span class="cond">(1/135)</span><span class="rw">金幣(220000)</span></div><div class="quest"><span class="no">45</span><span class="who">強盜頭目</span><span class="cond">(1/140)</span><span class="rw">金幣(225000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">46</span><span class="who">莫妮亞</span><span class="cond">(1/140)</span><span class="rw">金幣(230000)</span></div><div class="quest"><span class="no">47</span><span class="who">黑暗精靈</span><span class="cond">(1/145)</span><span class="rw">金幣(235000)</span></div><div class="quest"><span class="no">48</span><span class="who">思克巴</span><span class="cond">(1/145)</span><span class="rw">金幣(240000)</span></div><div class="quest"><span class="no">49</span><span class="who">食人妖精王</span><span class="cond">(1/150)</span><span class="rw">金幣(245000)</span></div><div class="quest"><span class="no">50</span><span class="who">阿魯巴</span><span class="cond">(1/150)</span><span class="rw">金幣(250000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">51</span><span class="who">亞力安</span><span class="cond">(1/155)</span><span class="rw">金幣(255000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">52</span><span class="who">歐吉</span><span class="cond">(1/155)</span><span class="rw">金幣(260000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">53</span><span class="who">思克巴女皇</span><span class="cond">(1/160)</span><span class="rw">金幣(265000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">54</span><span class="who">骷髏警衛</span><span class="cond">(1/160)</span><span class="rw">金幣(270000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">55</span><span class="who">骷髏神射手</span><span class="cond">(1/165)</span><span class="rw">金幣(275000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">56</span><span class="who">骷髏鬥士</span><span class="cond">(1/165)</span><span class="rw">金幣(280000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">57</span><span class="who">邪惡蜥蜴</span><span class="cond">(1/170)</span><span class="rw">金幣(285000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">58</span><span class="who">獨眼巨人</span><span class="cond">(1/170)</span><span class="rw">金幣(290000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">59</span><span class="who">飛龍</span><span class="cond">(1/3)</span><span class="rw">金幣(295000)、 對武器施法卷軸(祝福)、對盔甲施法卷軸(祝福)</span></div><div class="quest"><span class="no">60</span><span class="who">黑長者</span><span class="cond">(1/1)</span><span class="rw">金幣(300000)、 對武器施法卷軸(祝福)、對盔甲施法卷軸(祝福)</span></div><div class="quest"><span class="no">61</span><span class="who">變形怪</span><span class="cond">(1/180)</span><span class="rw">金幣(305000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">62</span><span class="who">鯊魚</span><span class="cond">(1/180)</span><span class="rw">金幣(310000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">63</span><span class="who">龍龜</span><span class="cond">(1/180)</span><span class="rw">金幣(315000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">64</span><span class="who">伊萊克頓</span><span class="cond">(1/185)</span><span class="rw">金幣(320000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">65</span><span class="who">奎斯坦修</span><span class="cond">(1/185)</span><span class="rw">金幣(325000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">66</span><span class="who">希爾黛斯</span><span class="cond">(1/185)</span><span class="rw">金幣(330000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">67</span><span class="who">火炎蛋</span><span class="cond">(1/190)</span><span class="rw">金幣(335000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">68</span><span class="who">爆彈花</span><span class="cond">(1/190)</span><span class="rw">金幣(340000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">69</span><span class="who">火蜥蜴</span><span class="cond">(1/190)</span><span class="rw">金幣(345000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">70</span><span class="who">龍蠅</span><span class="cond">(1/195)</span><span class="rw">金幣(350000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">71</span><span class="who">火焰戰士</span><span class="cond">(1/195)</span><span class="rw">金幣(355000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">72</span><span class="who">火焰弓箭手</span><span class="cond">(1/195)</span><span class="rw">金幣(360000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">73</span><span class="who">烈炎獸</span><span class="cond">(1/200)</span><span class="rw">金幣(365000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">74</span><span class="who">阿西塔基奧</span><span class="cond">(1/200)</span><span class="rw">金幣(370000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">75</span><span class="who">熔岩高崙</span><span class="cond">(1/200)</span><span class="rw">金幣(375000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">76</span><span class="who">影魔</span><span class="cond">(1/205)</span><span class="rw">金幣(380000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">77</span><span class="who">密密</span><span class="cond">(1/205)</span><span class="rw">金幣(385000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">78</span><span class="who">艾爾摩法師</span><span class="cond">(1/205)</span><span class="rw">金幣(390000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">79</span><span class="who">死神</span><span class="cond">(1/210)</span><span class="rw">金幣(395000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">80</span><span class="who">艾爾摩士兵</span><span class="cond">(1/210)</span><span class="rw">金幣(400000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">81</span><span class="who">艾爾摩將軍</span><span class="cond">(1/210)</span><span class="rw">金幣(405000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">82</span><span class="who">活鎧甲</span><span class="cond">(1/215)</span><span class="rw">金幣(410000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">83</span><span class="who">雪人</span><span class="cond">(1/215)</span><span class="rw">金幣(415000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">84</span><span class="who">雪怪</span><span class="cond">(1/215)</span><span class="rw">金幣(420000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">85</span><span class="who">冰原老虎</span><span class="cond">(1/220)</span><span class="rw">金幣(425000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">86</span><span class="who">鋼鐵高崙</span><span class="cond">(1/220)</span><span class="rw">金幣(430000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">87</span><span class="who">冰石高崙</span><span class="cond">(1/220)</span><span class="rw">金幣(435000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">88</span><span class="who">冰人</span><span class="cond">(1/225)</span><span class="rw">金幣(440000)、 對武器施法卷軸、對盔甲施法卷軸</span></div><div class="quest"><span class="no">89</span><span class="who">死亡騎士</span><span class="cond">(1/1)</span><span class="rw">金幣(445000)、 英雄娃娃卡[任選]</span></div><div class="quest"><span class="no">90</span><span class="who">不死鳥</span><span class="cond">(1/1)</span><span class="rw">金幣(450000)、 英雄變身卡[任選]</span></div></div>
   </div></details>
 
-  <details class="acc" id="g-stage"><summary>關卡任務</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-stage" role="tabpanel"><summary>關卡任務</summary><div class="acc-body">
     <img class="acc-img" src="aaa/關卡任務.png" alt="關卡任務" loading="lazy">
     <img class="acc-img" src="aaa/關卡任務2.png" alt="關卡任務" loading="lazy">
     <p>按照遊戲內指示操作即可前往關卡地圖。達成任務後即可獲得獎勵，進去地圖需有對應憑證，因此無法跳關或協助他人。怪物強度是 1.5 倍層層往上增加的，即便最頂裝也未必能打到頂層，純屬挑戰極限的設計。</p>
   </div></details>
 
-  <details class="acc" id="g-affix"><summary>附加詞條</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-affix" role="tabpanel"><summary>附加詞條</summary><div class="acc-body">
     <img class="acc-img" src="aaa/暗黑系統.png" alt="附加詞條" loading="lazy">
     <dl class="kv">
       <dt>詞條介紹</dt><dd>仿照暗黑破壞神系統，武器裝備會有隨機附加屬性（共 300 多種變化）。</dd>
@@ -737,7 +742,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-faction"><summary>陣營積分</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-faction" role="tabpanel"><summary>陣營積分</summary><div class="acc-body">
     <img class="acc-img" src="aaa/陣營積分.jpg" alt="陣營積分" loading="lazy">
     <dl class="kv">
       <dt>積分來源</dt><dd>陣營積分主要由寶區狩獵獲得，擊殺怪物即可持續累積。</dd>
@@ -751,7 +756,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-pattern"><summary>紋樣系統（Lv.1 → Lv.30 滿級）</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-pattern" role="tabpanel"><summary>紋樣系統（Lv.1 → Lv.30 滿級）</summary><div class="acc-body">
     <img class="acc-img" src="aaa/紋樣系統.jpg" alt="紋樣系統" loading="lazy">
     <div class="tier-grid">
       <div class="tier"><h4>1. 殷海薩紋樣</h4><p>Lv.1：HP +5、各項狀態耐性 +1<br>Lv.30：HP +150、昏迷耐性 +10、石化／睡眠／冰凍／支撐耐性 +20</p></div>
@@ -763,7 +768,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </div>
   </div></details>
 
-  <details class="acc" id="g-boss"><summary>殺王系統</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-boss" role="tabpanel"><summary>殺王系統</summary><div class="acc-body">
     <img class="acc-img" src="aaa/殺王排行.jpg" alt="殺王系統" loading="lazy">
     <dl class="kv">
       <dt>取得方式</dt><dd>殺王數透過擊殺頭目 (BOSS) 獲得，每擊殺一次即累積 1 點。</dd>
@@ -773,7 +778,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-title"><summary>稱號加成 — 各職業第一名</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-title" role="tabpanel"><summary>稱號加成 — 各職業第一名</summary><div class="acc-body">
     <img class="acc-img" src="aaa/稱號加成.png" alt="稱號加成" loading="lazy">
     <dl class="kv">
       <dt>取得方式</dt><dd>各職業排行榜第一名自動享有稱號加成：第一王族、第一騎士、第一法師、第一妖精、第一黑暗妖精。登入時會顯示 [啟用] 第一X加成。</dd>
@@ -782,7 +787,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-treasure"><summary>寶區介紹</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-treasure" role="tabpanel"><summary>寶區介紹</summary><div class="acc-body">
     <img class="acc-img" src="aaa/寶區.jpg" alt="寶區介紹" loading="lazy">
     <dl class="kv">
       <dt>前往方式</dt><dd>透過說話卷軸傳送。寶區 1~7 樓都打通的，可以爬樓梯上樓。</dd>
@@ -792,7 +797,7 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-dummy"><summary>假人淘寶</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-dummy" role="tabpanel"><summary>假人淘寶</summary><div class="acc-body">
     <img class="acc-img" src="aaa/假人售賣.png" alt="假人淘寶" loading="lazy">
     <dl class="kv">
       <dt>功能說明</dt><dd>提供玩家搜刮寶物與道具（金幣購買）：包裝武器、裝備、魔法書、商城道具。</dd>
@@ -800,35 +805,35 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     </dl>
   </div></details>
 
-  <details class="acc" id="g-petbook"><summary>寵物圖鑑</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-petbook" role="tabpanel"><summary>寵物圖鑑</summary><div class="acc-body">
     <img class="acc-img" src="aaa/寵物圖鑑.png" alt="寵物圖鑑" loading="lazy">
     <dl class="kv">
       <dt>功能說明</dt><dd>擊殺指定怪物機率可獲得圖鑑，雙擊直接登入成就以增加被動效果。</dd>
     </dl>
   </div></details>
 
-  <details class="acc" id="g-highpet"><summary>高寵系統</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-highpet" role="tabpanel"><summary>高寵系統</summary><div class="acc-body">
     <img class="acc-img" src="aaa/119.jpg" alt="高寵系統" loading="lazy">
     <dl class="kv">
       <dt>功能說明</dt><dd>高寵會自動瞬移跟隨主人，直到手動關閉。同時僅能連線一位角色。</dd>
     </dl>
   </div></details>
 
-  <details class="acc" id="g-gem"><summary>寶石凹槽</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-gem" role="tabpanel"><summary>寶石凹槽</summary><div class="acc-body">
     <img class="acc-img" src="aaa/夢幻之島.jpg" alt="寶石凹槽" loading="lazy">
     <dl class="kv">
       <dt>功能說明</dt><dd>武器防具可進行打洞、並塞入寶石（夢幻之島掉落）。武器上限 3 顆、防具上限 1 顆。</dd>
     </dl>
   </div></details>
 
-  <details class="acc" id="g-lottery"><summary>在線抽獎</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-lottery" role="tabpanel"><summary>在線抽獎</summary><div class="acc-body">
     <img class="acc-img" src="aaa/在線抽獎.jpg" alt="在線抽獎" loading="lazy">
     <dl class="kv">
       <dt>規則說明</dt><dd>每個整點的三十分進行抽取一名幸運玩家；在線人數須超過 10 人並等級須超過 50 級；每個時段獎勵略有不同，也會持續更新去調換。</dd>
     </dl>
   </div></details>
 
-  <details class="acc" id="g-attr"><summary>屬性卷軸</summary><div class="acc-body">
+  <details class="acc guide-panel" id="g-attr" role="tabpanel"><summary>屬性卷軸</summary><div class="acc-body">
     <img class="acc-img" src="aaa/戰天堂.jpg" alt="屬性卷軸" loading="lazy">
     <ul>
       <li><strong>地屬性（吸血）：</strong>攻擊發動時，回復對應數值的 HP。</li>
@@ -1021,14 +1026,44 @@ code{background:rgba(255,255,255,.12);padding:2px 9px;border-radius:7px;font-fam
     document.title=(name==="home"?"戰天堂":"戰天堂 · "+(document.querySelector('.nav-links a[data-tab="'+name+'"]')||{}).textContent||"戰天堂");
     scrollToEl(focusEl||null);
   }
+  var guidePanels=document.querySelectorAll("#guide details.guide-panel");
+  var guideTabs=document.querySelectorAll(".guide-nav a[data-guide]");
+  var currentGuide="g-tutorial";
+  function showGuide(id){
+    var found=false;
+    guidePanels.forEach(function(el){if(el.id===id)found=true});
+    if(!found)id="g-tutorial";
+    currentGuide=id;
+    guidePanels.forEach(function(el){
+      var on=el.id===id;
+      el.classList.toggle("active",on);
+      el.open=on;
+    });
+    guideTabs.forEach(function(a){
+      var on=a.getAttribute("data-guide")===id;
+      a.classList.toggle("active",on);
+      a.setAttribute("aria-selected",on?"true":"false");
+    });
+  }
+  guidePanels.forEach(function(el){
+    var sum=el.querySelector("summary");
+    if(sum)sum.addEventListener("click",function(e){e.preventDefault();el.open=true});
+  });
+  showGuide(currentGuide);
   function apply(){
     var h=(location.hash||"").replace(/^#/,"");
     if(!h||h==="home"||h==="top"){show("home",null);return}
     if(h==="news"||h==="outline"){show("home",document.getElementById(h));return}
+    if(h==="guide"){showGuide(currentGuide);show("guide",null);return}
     if(panels[h]){show(h,null);return}
     var el=document.getElementById(h);
     if(el){
       var panel=el.closest(".tab-panel");
+      if(el.classList.contains("guide-panel")){
+        showGuide(h);
+        show("guide",document.getElementById("guide"));
+        return;
+      }
       if(el.tagName==="DETAILS")el.open=true;
       show(panel?panel.getAttribute("data-panel"):"home",el);
       return;
@@ -1052,14 +1087,7 @@ var DATA={"weapons":[{"name":"流星錘","type":"blunt","small":9,"large":10,"sa
 "use strict";
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 
-/* guide chips open accordion */
-document.querySelectorAll(".guide-nav a").forEach(function(a){
-  a.addEventListener("click",function(){
-    var t=document.querySelector(a.getAttribute("href"));
-    if(t&&t.tagName==="DETAILS")t.open=true;
-  });
-});
-
+/* guide sub-tabs handled by hash routing above */
 /* copy gift codes */
 document.querySelectorAll(".copy-btn").forEach(function(b){
   b.addEventListener("click",function(){
