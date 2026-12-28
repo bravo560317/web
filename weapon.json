@@ -1,521 +1,539 @@
 ﻿[
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
         "id":  146,
+        "type":  "blunt",
         "effects":  [
 
                     ],
-        "name":  "流星錘",
-        "type":  "blunt",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
         "large":  10,
-        "safenchant":  6,
-        "small":  9
+        "small":  9,
+        "name":  "流星錘",
+        "gfx":  68,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  140,
+        "type":  "blunt",
         "effects":  [
 
                     ],
-        "name":  "釘錘",
-        "type":  "blunt",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
         "large":  8,
-        "safenchant":  6,
-        "small":  6
+        "small":  6,
+        "name":  "釘錘",
+        "gfx":  67,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  139,
+        "type":  "blunt",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  4,
+        "small":  6,
         "name":  "弗萊爾",
-        "type":  "blunt",
-        "large":  4,
-        "safenchant":  6,
-        "small":  6
+        "gfx":  42,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  138,
+        "type":  "blunt",
         "effects":  [
 
                     ],
-        "name":  "木棒",
-        "type":  "blunt",
-        "large":  3,
-        "safenchant":  6,
-        "small":  6
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
-        "id":  137,
-        "effects":  [
-
-                    ],
-        "name":  "亞連",
-        "type":  "blunt",
-        "large":  4,
-        "safenchant":  6,
-        "small":  4
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
-        "id":  136,
+        "large":  3,
+        "small":  6,
+        "name":  "木棒",
+        "gfx":  31,
+        "safenchant":  6
+    },
+    {
+        "id":  137,
+        "type":  "blunt",
         "effects":  [
 
                     ],
-        "name":  "斧",
-        "type":  "blunt",
-        "large":  5,
-        "safenchant":  6,
-        "small":  3
-    },
-    {
         "jobs":  [
+                     "王族",
+                     "騎士",
                      "妖精"
                  ],
+        "large":  4,
+        "small":  4,
+        "name":  "亞連",
+        "gfx":  8,
+        "safenchant":  6
+    },
+    {
+        "id":  136,
+        "type":  "blunt",
+        "effects":  [
+
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  5,
+        "small":  3,
+        "name":  "斧",
+        "gfx":  1,
+        "safenchant":  6
+    },
+    {
         "id":  184,
+        "type":  "bow",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +4",
                         "敏捷 +2"
                     ],
-        "name":  "製．赤焰之弓",
-        "type":  "bow",
+        "jobs":  [
+                     "妖精"
+                 ],
         "large":  5,
-        "safenchant":  6,
-        "small":  5
+        "small":  5,
+        "name":  "製．赤焰之弓",
+        "gfx":  1018,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "妖精",
-                     "黑妖",
-                     "幻術"
-                 ],
         "id":  189,
+        "type":  "bow",
         "effects":  [
                         "命中 +4",
                         "額外攻擊 +6"
                     ],
-        "name":  "暗黑十字弓",
-        "type":  "bow",
+        "jobs":  [
+                     "妖精",
+                     "黑妖",
+                     "幻術"
+                 ],
         "large":  5,
-        "safenchant":  6,
-        "small":  5
+        "small":  5,
+        "name":  "暗黑十字弓",
+        "gfx":  1080,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "騎士",
-                     "妖精"
-                 ],
         "id":  180,
+        "type":  "bow",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +2"
                     ],
-        "name":  "十字弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  3
-    },
-    {
         "jobs":  [
+                     "騎士",
                      "妖精"
                  ],
+        "large":  2,
+        "small":  3,
+        "name":  "十字弓",
+        "gfx":  305,
+        "safenchant":  6
+    },
+    {
         "id":  181,
+        "type":  "bow",
         "effects":  [
                         "額外攻擊 +3"
                     ],
-        "name":  "尤米弓",
-        "type":  "bow",
+        "jobs":  [
+                     "妖精"
+                 ],
         "large":  3,
-        "safenchant":  6,
-        "small":  3
+        "small":  3,
+        "name":  "尤米弓",
+        "gfx":  123,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "妖精",
-                     "黑妖",
-                     "幻術"
-                 ],
         "id":  177,
+        "type":  "bow",
         "effects":  [
                         "命中 +5",
                         "額外攻擊 +2"
                     ],
-        "name":  "幽暗十字弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  3
-    },
-    {
         "jobs":  [
                      "妖精",
                      "黑妖",
                      "幻術"
                  ],
+        "large":  2,
+        "small":  3,
+        "name":  "幽暗十字弓",
+        "gfx":  1066,
+        "safenchant":  6
+    },
+    {
         "id":  186,
+        "type":  "bow",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +1",
                         "敏捷 +1"
                     ],
-        "name":  "狄亞得十字弓",
-        "type":  "bow",
-        "large":  3,
-        "safenchant":  6,
-        "small":  3
-    },
-    {
         "jobs":  [
                      "妖精",
-                     "黑妖"
+                     "黑妖",
+                     "幻術"
                  ],
+        "large":  3,
+        "small":  3,
+        "name":  "狄亞得十字弓",
+        "gfx":  1513,
+        "safenchant":  6
+    },
+    {
         "id":  187,
+        "type":  "bow",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +2"
                     ],
-        "name":  "拉斯塔巴德十字弓",
-        "type":  "bow",
-        "large":  3,
-        "safenchant":  6,
-        "small":  3
-    },
-    {
         "jobs":  [
                      "妖精",
-                     "幻術"
+                     "黑妖"
                  ],
+        "large":  3,
+        "small":  3,
+        "name":  "拉斯塔巴德十字弓",
+        "gfx":  1336,
+        "safenchant":  6
+    },
+    {
         "id":  188,
+        "type":  "bow",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +3"
                     ],
-        "name":  "拉斯塔巴德重十字弓",
-        "type":  "bow",
+        "jobs":  [
+                     "妖精",
+                     "幻術"
+                 ],
         "large":  3,
-        "safenchant":  6,
-        "small":  3
+        "small":  3,
+        "name":  "拉斯塔巴德重十字弓",
+        "gfx":  1328,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  173,
+        "type":  "bow",
         "effects":  [
                         "額外攻擊 +-1"
                     ],
-        "name":  "短弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
-        "jobs":  [
-                     "妖精"
-                 ],
-        "id":  170,
-        "effects":  [
-                        "額外攻擊 +1"
-                    ],
-        "name":  "精靈弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  2,
+        "small":  2,
+        "name":  "短弓",
+        "gfx":  20,
+        "safenchant":  6
+    },
+    {
+        "id":  170,
+        "type":  "bow",
+        "effects":  [
+                        "額外攻擊 +1"
+                    ],
+        "jobs":  [
+                     "妖精"
+                 ],
+        "large":  2,
+        "small":  2,
+        "name":  "精靈弓",
+        "gfx":  18,
+        "safenchant":  6
+    },
+    {
         "id":  169,
+        "type":  "bow",
         "effects":  [
                         "命中 +5",
                         "額外攻擊 +1"
                     ],
-        "name":  "獵人之弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精",
-                     "幻術"
-                 ],
-        "id":  176,
-        "effects":  [
-                        "命中 +2",
-                        "額外攻擊 +2"
-                    ],
-        "name":  "拉斯塔巴德弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "幻術"
-                 ],
-        "id":  215,
-        "effects":  [
-                        "額外攻擊 +1",
-                        "敏捷 +1"
-                    ],
-        "name":  "敏捷精靈弓",
-        "type":  "bow",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  2,
+        "small":  2,
+        "name":  "獵人之弓",
+        "gfx":  279,
+        "safenchant":  6
+    },
+    {
+        "id":  176,
+        "type":  "bow",
+        "effects":  [
+                        "命中 +2",
+                        "額外攻擊 +2"
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "幻術"
+                 ],
+        "large":  2,
+        "small":  2,
+        "name":  "拉斯塔巴德弓",
+        "gfx":  1326,
+        "safenchant":  6
+    },
+    {
+        "id":  215,
+        "type":  "bow",
+        "effects":  [
+                        "額外攻擊 +1",
+                        "敏捷 +1"
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ],
+        "large":  2,
+        "small":  2,
+        "name":  "敏捷精靈弓",
+        "gfx":  18,
+        "safenchant":  6
+    },
+    {
         "id":  172,
+        "type":  "bow",
         "effects":  [
 
                     ],
-        "name":  "弓",
-        "type":  "bow",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
         "large":  1,
-        "safenchant":  6,
-        "small":  1
+        "small":  1,
+        "name":  "弓",
+        "gfx":  278,
+        "safenchant":  6
     },
     {
+        "id":  167,
+        "type":  "bow",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "妖精",
                      "幻術"
                  ],
-        "id":  167,
-        "effects":  [
-
-                    ],
-        "name":  "受封印 被遺忘的弩槍",
-        "type":  "bow",
         "large":  1,
-        "safenchant":  -1,
-        "small":  1
+        "small":  1,
+        "name":  "受封印 被遺忘的弩槍",
+        "gfx":  278,
+        "safenchant":  -1
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  164,
+        "type":  "claw",
         "effects":  [
                         "命中 +4",
                         "額外攻擊 +5",
                         "發動率 +33%"
                     ],
-        "name":  "暗黑鋼爪",
-        "type":  "claw",
-        "large":  18,
-        "safenchant":  6,
-        "small":  22
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  18,
+        "small":  22,
+        "name":  "暗黑鋼爪",
+        "gfx":  1079,
+        "safenchant":  6
+    },
+    {
         "id":  13,
+        "type":  "claw",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +2"
                     ],
-        "name":  "死亡之指",
-        "type":  "claw",
-        "large":  15,
-        "safenchant":  6,
-        "small":  17
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  15,
+        "small":  17,
+        "name":  "死亡之指",
+        "gfx":  1317,
+        "safenchant":  6
+    },
+    {
         "id":  161,
+        "type":  "claw",
         "effects":  [
                         "發動率 +33%"
                     ],
-        "name":  "大馬士革鋼爪",
-        "type":  "claw",
-        "large":  13,
-        "safenchant":  6,
-        "small":  17
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  13,
+        "small":  17,
+        "name":  "大馬士革鋼爪",
+        "gfx":  1070,
+        "safenchant":  6
+    },
+    {
         "id":  162,
+        "type":  "claw",
         "effects":  [
                         "額外攻擊 +3",
                         "發動率 +33%"
                     ],
-        "name":  "幽暗鋼爪",
-        "type":  "claw",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  15,
-        "safenchant":  6,
-        "small":  17
+        "small":  17,
+        "name":  "幽暗鋼爪",
+        "gfx":  1065,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  158,
+        "type":  "claw",
         "effects":  [
                         "額外攻擊 +2",
                         "發動率 +33%"
                     ],
-        "name":  "黑暗鋼爪",
-        "type":  "claw",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  11,
-        "safenchant":  6,
-        "small":  14
+        "small":  14,
+        "name":  "黑暗鋼爪",
+        "gfx":  1073,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  159,
+        "type":  "claw",
         "effects":  [
                         "命中 +2",
                         "發動率 +33%"
                     ],
-        "name":  "短鋼爪",
-        "type":  "claw",
-        "large":  12,
-        "safenchant":  6,
-        "small":  14
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  12,
+        "small":  14,
+        "name":  "短鋼爪",
+        "gfx":  1089,
+        "safenchant":  6
+    },
+    {
         "id":  157,
+        "type":  "claw",
         "effects":  [
                         "額外攻擊 +2",
                         "發動率 +33%"
                     ],
+        "jobs":  [
+                     "黑妖"
+                 ],
+        "large":  10,
+        "small":  13,
         "name":  "銀光鋼爪",
-        "type":  "claw",
-        "large":  10,
-        "safenchant":  6,
-        "small":  13
+        "gfx":  1086,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  154,
+        "type":  "claw",
         "effects":  [
                         "命中 +1",
                         "發動率 +33%"
                     ],
-        "name":  "暗影鋼爪",
-        "type":  "claw",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  10,
-        "safenchant":  6,
-        "small":  12
+        "small":  12,
+        "name":  "暗影鋼爪",
+        "gfx":  1084,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  153,
+        "type":  "claw",
         "effects":  [
                         "命中 +1",
                         "發動率 +33%"
                     ],
-        "name":  "鋼鐵鋼爪",
-        "type":  "claw",
-        "large":  8,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  8,
+        "small":  10,
+        "name":  "鋼鐵鋼爪",
+        "gfx":  1091,
+        "safenchant":  6
+    },
+    {
         "id":  152,
+        "type":  "claw",
         "effects":  [
                         "命中 +2",
                         "發動率 +33%"
                     ],
-        "name":  "青銅鋼爪",
-        "type":  "claw",
-        "large":  7,
-        "safenchant":  6,
-        "small":  8
-    },
-    {
         "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
                      "黑妖"
                  ],
+        "large":  7,
+        "small":  8,
+        "name":  "青銅鋼爪",
+        "gfx":  1068,
+        "safenchant":  6
+    },
+    {
         "id":  11,
+        "type":  "dagger",
         "effects":  [
                         "額外攻擊 +1"
                     ],
-        "name":  "水晶短劍",
-        "type":  "dagger",
-        "large":  4,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -523,17 +541,18 @@
                      "妖精",
                      "黑妖"
                  ],
+        "large":  4,
+        "small":  10,
+        "name":  "水晶短劍",
+        "gfx":  1921,
+        "safenchant":  6
+    },
+    {
         "id":  10,
+        "type":  "dagger",
         "effects":  [
                         "命中 +1"
                     ],
-        "name":  "小武士刀",
-        "type":  "dagger",
-        "large":  8,
-        "safenchant":  6,
-        "small":  8
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -541,17 +560,18 @@
                      "妖精",
                      "黑妖"
                  ],
+        "large":  8,
+        "small":  8,
+        "name":  "小武士刀",
+        "gfx":  1341,
+        "safenchant":  6
+    },
+    {
         "id":  9,
+        "type":  "dagger",
         "effects":  [
                         "額外攻擊 +2"
                     ],
-        "name":  "奧裡哈魯根短劍",
-        "type":  "dagger",
-        "large":  7,
-        "safenchant":  6,
-        "small":  7
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -559,634 +579,695 @@
                      "妖精",
                      "黑妖"
                  ],
+        "large":  7,
+        "small":  7,
+        "name":  "奧裡哈魯根短劍",
+        "gfx":  1635,
+        "safenchant":  6
+    },
+    {
         "id":  1,
+        "type":  "dagger",
         "effects":  [
                         "命中 +2"
                     ],
-        "name":  "歐西斯匕首",
-        "type":  "dagger",
-        "large":  3,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
         "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
                      "黑妖"
                  ],
+        "large":  3,
+        "small":  2,
+        "name":  "歐西斯匕首",
+        "gfx":  34,
+        "safenchant":  6
+    },
+    {
         "id":  76,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +7",
                         "額外攻擊 +2",
                         "發動率 +25%"
                     ],
-        "name":  "倫得雙刀",
-        "type":  "edoryu",
-        "large":  8,
-        "safenchant":  6,
-        "small":  18
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  8,
+        "small":  18,
+        "name":  "倫得雙刀",
+        "gfx":  1260,
+        "safenchant":  6
+    },
+    {
         "id":  84,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +4",
                         "額外攻擊 +3",
                         "發動率 +25%"
                     ],
-        "name":  "暗黑雙刀",
-        "type":  "edoryu",
-        "large":  14,
-        "safenchant":  6,
-        "small":  18
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  14,
+        "small":  18,
+        "name":  "暗黑雙刀",
+        "gfx":  1078,
+        "safenchant":  6
+    },
+    {
         "id":  80,
+        "type":  "edoryu",
         "effects":  [
                         "發動率 +25%"
                     ],
-        "name":  "大馬士革雙刀",
-        "type":  "edoryu",
-        "large":  9,
-        "safenchant":  6,
-        "small":  15
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  9,
+        "small":  15,
+        "name":  "大馬士革雙刀",
+        "gfx":  1069,
+        "safenchant":  6
+    },
+    {
         "id":  81,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +1",
                         "發動率 +25%"
                     ],
+        "jobs":  [
+                     "黑妖"
+                 ],
+        "large":  10,
+        "small":  15,
         "name":  "幽暗雙刀",
-        "type":  "edoryu",
-        "large":  10,
-        "safenchant":  6,
-        "small":  15
+        "gfx":  1064,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  82,
+        "type":  "edoryu",
         "effects":  [
                         "發動率 +25%"
                     ],
-        "name":  "拉斯塔巴德雙刀",
-        "type":  "edoryu",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  10,
-        "safenchant":  6,
-        "small":  15
+        "small":  15,
+        "name":  "拉斯塔巴德雙刀",
+        "gfx":  1324,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  83,
+        "type":  "edoryu",
         "effects":  [
                         "發動率 +25%"
                     ],
-        "name":  "狄亞得雙刀",
-        "type":  "edoryu",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  11,
-        "safenchant":  6,
-        "small":  15
+        "small":  15,
+        "name":  "狄亞得雙刀",
+        "gfx":  1512,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  77,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +2",
                         "發動率 +25%"
                     ],
+        "jobs":  [
+                     "黑妖"
+                 ],
+        "large":  8,
+        "small":  13,
         "name":  "短雙刀",
-        "type":  "edoryu",
-        "large":  8,
-        "safenchant":  6,
-        "small":  13
+        "gfx":  1088,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  75,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +3",
                         "發動率 +25%"
                     ],
+        "jobs":  [
+                     "黑妖"
+                 ],
+        "large":  8,
+        "small":  12,
         "name":  "黑暗雙刀",
-        "type":  "edoryu",
-        "large":  8,
-        "safenchant":  6,
-        "small":  12
+        "gfx":  1072,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖"
-                 ],
         "id":  72,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +1",
                         "發動率 +25%"
                     ],
-        "name":  "暗影雙刀",
-        "type":  "edoryu",
-        "large":  7,
-        "safenchant":  6,
-        "small":  11
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  7,
+        "small":  11,
+        "name":  "暗影雙刀",
+        "gfx":  1083,
+        "safenchant":  6
+    },
+    {
         "id":  74,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +3",
                         "發動率 +25%"
                     ],
-        "name":  "銀光雙刀",
-        "type":  "edoryu",
-        "large":  8,
-        "safenchant":  6,
-        "small":  11
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  8,
+        "small":  11,
+        "name":  "銀光雙刀",
+        "gfx":  1085,
+        "safenchant":  6
+    },
+    {
         "id":  71,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +1",
                         "發動率 +25%"
                     ],
-        "name":  "鋼鐵雙刀",
-        "type":  "edoryu",
-        "large":  7,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  7,
+        "small":  10,
+        "name":  "鋼鐵雙刀",
+        "gfx":  1090,
+        "safenchant":  6
+    },
+    {
         "id":  69,
+        "type":  "edoryu",
         "effects":  [
                         "命中 +2",
                         "發動率 +25%"
                     ],
-        "name":  "青銅雙刀",
-        "type":  "edoryu",
-        "large":  6,
-        "safenchant":  6,
-        "small":  8
-    },
-    {
         "jobs":  [
                      "黑妖"
                  ],
+        "large":  6,
+        "small":  8,
+        "name":  "青銅雙刀",
+        "gfx":  1067,
+        "safenchant":  6
+    },
+    {
         "id":  70,
+        "type":  "edoryu",
         "effects":  [
                         "額外攻擊 +3",
                         "發動率 +25%"
                     ],
-        "name":  "尖刺雙刀",
-        "type":  "edoryu",
+        "jobs":  [
+                     "黑妖"
+                 ],
         "large":  8,
-        "safenchant":  6,
-        "small":  8
+        "small":  8,
+        "name":  "尖刺雙刀",
+        "gfx":  1920,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "黑妖",
-                     "龍騎"
-                 ],
         "id":  193,
+        "type":  "gauntlet",
         "effects":  [
                         "命中 +1"
                     ],
-        "name":  "鐵手甲",
-        "type":  "gauntlet",
-        "large":  2,
-        "safenchant":  6,
-        "small":  2
-    },
-    {
         "jobs":  [
                      "黑妖",
                      "龍騎"
                  ],
+        "large":  2,
+        "small":  2,
+        "name":  "鐵手甲",
+        "gfx":  1095,
+        "safenchant":  6
+    },
+    {
         "id":  194,
+        "type":  "gauntlet",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +1"
                     ],
-        "name":  "真鐵手甲",
-        "type":  "gauntlet",
+        "jobs":  [
+                     "黑妖",
+                     "龍騎"
+                 ],
         "large":  2,
-        "safenchant":  6,
-        "small":  2
+        "small":  2,
+        "name":  "真鐵手甲",
+        "gfx":  1095,
+        "safenchant":  6
     },
     {
+        "id":  182,
+        "type":  "singlebow",
+        "effects":  [
+                        "命中 +5",
+                        "額外攻擊 +5"
+                    ],
         "jobs":  [
                      "妖精",
                      "黑妖",
                      "幻術"
                  ],
-        "id":  182,
-        "effects":  [
-                        "命中 +5",
-                        "額外攻擊 +5"
-                    ],
-        "name":  "古老的弩槍",
-        "type":  "singlebow",
         "large":  3,
-        "safenchant":  6,
-        "small":  3
+        "small":  3,
+        "name":  "古老的弩槍",
+        "gfx":  896,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
         "id":  101,
+        "type":  "singlespear",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
+        "large":  8,
+        "small":  8,
         "name":  "拉斯塔巴德矛",
-        "type":  "singlespear",
-        "large":  8,
-        "safenchant":  6,
-        "small":  8
+        "gfx":  1333,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  96,
+        "type":  "singlespear",
         "effects":  [
 
                     ],
-        "name":  "矛",
-        "type":  "singlespear",
-        "large":  8,
-        "safenchant":  6,
-        "small":  6
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
-        "id":  94,
-        "effects":  [
-
-                    ],
-        "name":  "帕提森",
-        "type":  "singlespear",
-        "large":  6,
-        "safenchant":  6,
-        "small":  6
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士"
-                 ],
-        "id":  95,
-        "effects":  [
-
-                    ],
-        "name":  "矛",
-        "type":  "singlespear",
-        "large":  8,
-        "safenchant":  6,
-        "small":  6
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
-        "id":  93,
-        "effects":  [
-
-                    ],
-        "name":  "三叉戟",
-        "type":  "singlespear",
-        "large":  5,
-        "safenchant":  6,
-        "small":  4
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
-        "id":  91,
+        "large":  8,
+        "small":  6,
+        "name":  "矛",
+        "gfx":  98,
+        "safenchant":  6
+    },
+    {
+        "id":  94,
+        "type":  "singlespear",
         "effects":  [
 
                     ],
-        "name":  "歐西斯之矛",
-        "type":  "singlespear",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
         "large":  6,
-        "safenchant":  6,
-        "small":  4
+        "small":  6,
+        "name":  "帕提森",
+        "gfx":  72,
+        "safenchant":  6
     },
     {
+        "id":  95,
+        "type":  "singlespear",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "王族",
                      "騎士"
                  ],
+        "large":  8,
+        "small":  6,
+        "name":  "矛",
+        "gfx":  60,
+        "safenchant":  6
+    },
+    {
+        "id":  93,
+        "type":  "singlespear",
+        "effects":  [
+
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
+        "large":  5,
+        "small":  4,
+        "name":  "三叉戟",
+        "gfx":  111,
+        "safenchant":  6
+    },
+    {
+        "id":  91,
+        "type":  "singlespear",
+        "effects":  [
+
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  6,
+        "small":  4,
+        "name":  "歐西斯之矛",
+        "gfx":  100,
+        "safenchant":  6
+    },
+    {
         "id":  107,
+        "type":  "spear",
         "effects":  [
                         "命中 +4",
                         "HP +50"
                     ],
-        "name":  "深紅長矛",
-        "type":  "spear",
+        "jobs":  [
+                     "王族",
+                     "騎士"
+                 ],
         "large":  19,
-        "safenchant":  6,
-        "small":  19
+        "small":  19,
+        "name":  "深紅長矛",
+        "gfx":  38,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "騎士"
-                 ],
         "id":  106,
+        "type":  "spear",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "騎士"
+                 ],
+        "large":  17,
+        "small":  17,
         "name":  "貝卡合金",
-        "type":  "spear",
-        "large":  17,
-        "safenchant":  6,
-        "small":  17
+        "gfx":  38,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士"
-                 ],
         "id":  103,
+        "type":  "spear",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士"
+                 ],
+        "large":  12,
+        "small":  16,
         "name":  "戟",
-        "type":  "spear",
-        "large":  12,
-        "safenchant":  6,
-        "small":  16
+        "gfx":  50,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士"
-                 ],
         "id":  102,
+        "type":  "spear",
         "effects":  [
                         "命中 +3"
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士"
+                 ],
+        "large":  17,
+        "small":  15,
         "name":  "露西錘",
-        "type":  "spear",
-        "large":  17,
-        "safenchant":  6,
-        "small":  15
+        "gfx":  66,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
         "id":  104,
+        "type":  "spear",
         "effects":  [
                         "命中 +3"
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
+        "large":  14,
+        "small":  14,
         "name":  "法丘",
-        "type":  "spear",
-        "large":  14,
-        "safenchant":  6,
-        "small":  14
+        "gfx":  41,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
         "id":  98,
+        "type":  "spear",
         "effects":  [
 
                     ],
-        "name":  "闊矛",
-        "type":  "spear",
-        "large":  16,
-        "safenchant":  6,
-        "small":  12
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精"
                  ],
+        "large":  16,
+        "small":  12,
+        "name":  "闊矛",
+        "gfx":  45,
+        "safenchant":  6
+    },
+    {
         "id":  97,
+        "type":  "spear",
         "effects":  [
 
                     ],
-        "name":  "吉薩",
-        "type":  "spear",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
         "large":  14,
-        "safenchant":  6,
-        "small":  12
+        "small":  12,
+        "name":  "吉薩",
+        "gfx":  48,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士"
-                 ],
         "id":  90,
+        "type":  "spear",
         "effects":  [
 
                     ],
-        "name":  "巴迪須",
-        "type":  "spear",
-        "large":  12,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士"
                  ],
+        "large":  12,
+        "small":  10,
+        "name":  "巴迪須",
+        "gfx":  11,
+        "safenchant":  6
+    },
+    {
         "id":  92,
+        "type":  "spear",
         "effects":  [
 
                     ],
-        "name":  "柴刀",
-        "type":  "spear",
+        "jobs":  [
+                     "王族",
+                     "騎士"
+                 ],
         "large":  17,
-        "safenchant":  6,
-        "small":  10
+        "small":  10,
+        "name":  "柴刀",
+        "gfx":  13,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "法師",
-                     "幻術"
-                 ],
         "id":  127,
+        "type":  "staff",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +3",
                         "力量 +2",
                         "魔攻 +1"
                     ],
-        "name":  "鋼鐵瑪那魔杖",
-        "type":  "staff",
+        "jobs":  [
+                     "法師",
+                     "幻術"
+                 ],
         "large":  13,
-        "safenchant":  6,
-        "small":  13
+        "small":  13,
+        "name":  "鋼鐵瑪那魔杖",
+        "gfx":  293,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "法師"
-                 ],
         "id":  131,
+        "type":  "staff",
         "effects":  [
                         "額外攻擊 +3",
                         "魔攻 +-2"
                     ],
-        "name":  "力量魔法杖",
-        "type":  "staff",
-        "large":  9,
-        "safenchant":  6,
-        "small":  9
-    },
-    {
         "jobs":  [
                      "法師"
                  ],
+        "large":  9,
+        "small":  9,
+        "name":  "力量魔法杖",
+        "gfx":  293,
+        "safenchant":  6
+    },
+    {
         "id":  126,
+        "type":  "staff",
         "effects":  [
                         "命中 +-2",
                         "魔攻 +1"
                     ],
-        "name":  "瑪那魔杖",
-        "type":  "staff",
-        "large":  7,
-        "safenchant":  6,
-        "small":  7
-    },
-    {
         "jobs":  [
                      "法師"
                  ],
+        "large":  7,
+        "small":  7,
+        "name":  "瑪那魔杖",
+        "gfx":  293,
+        "safenchant":  6
+    },
+    {
         "id":  129,
+        "type":  "staff",
         "effects":  [
                         "魔攻 +3",
                         "魔法傷害 +3"
                     ],
-        "name":  "美基魔法杖",
-        "type":  "staff",
+        "jobs":  [
+                     "法師"
+                 ],
         "large":  5,
-        "safenchant":  6,
-        "small":  4
+        "small":  4,
+        "name":  "美基魔法杖",
+        "gfx":  297,
+        "safenchant":  6
     },
     {
+        "id":  128,
+        "type":  "staff",
+        "effects":  [
+                        "魔攻 +1",
+                        "魔法傷害 +1"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
-        "id":  128,
-        "effects":  [
-                        "魔攻 +1",
-                        "魔法傷害 +1"
-                    ],
-        "name":  "橡木魔法杖",
-        "type":  "staff",
         "large":  4,
-        "safenchant":  6,
-        "small":  3
+        "small":  3,
+        "name":  "橡木魔法杖",
+        "gfx":  291,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "法師"
-                 ],
         "id":  125,
+        "type":  "staff",
         "effects":  [
                         "魔攻 +1"
                     ],
-        "name":  "巫術魔法杖",
-        "type":  "staff",
+        "jobs":  [
+                     "法師"
+                 ],
         "large":  3,
-        "safenchant":  6,
-        "small":  2
+        "small":  2,
+        "name":  "巫術魔法杖",
+        "gfx":  292,
+        "safenchant":  6
     },
     {
+        "id":  122,
+        "type":  "staff",
+        "effects":  [
+                        "魔攻 +1"
+                    ],
         "jobs":  [
                      "法師",
                      "幻術"
                  ],
-        "id":  122,
-        "effects":  [
-                        "魔攻 +1"
-                    ],
-        "name":  "拉斯塔巴德魔杖",
-        "type":  "staff",
         "large":  3,
-        "safenchant":  6,
-        "small":  2
+        "small":  2,
+        "name":  "拉斯塔巴德魔杖",
+        "gfx":  1334,
+        "safenchant":  6
     },
     {
+        "id":  276,
+        "type":  "staff",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "妖精",
                      "幻術"
                  ],
-        "id":  276,
+        "large":  1,
+        "small":  1,
+        "name":  "受封印 被遺忘的法杖",
+        "gfx":  291,
+        "safenchant":  -1
+    },
+    {
+        "id":  115,
+        "type":  "staff",
         "effects":  [
 
                     ],
-        "name":  "受封印 被遺忘的法杖",
-        "type":  "staff",
-        "large":  1,
-        "safenchant":  -1,
-        "small":  1
-    },
-    {
         "jobs":  [
                      "法師"
                  ],
-        "id":  115,
-        "effects":  [
-
-                    ],
-        "name":  "水晶魔杖",
-        "type":  "staff",
         "large":  1,
-        "safenchant":  6,
-        "small":  1
+        "small":  1,
+        "name":  "水晶魔杖",
+        "gfx":  939,
+        "safenchant":  6
     },
     {
+        "id":  68,
+        "type":  "sword",
+        "effects":  [
+                        "命中 +5",
+                        "額外攻擊 +8"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1194,286 +1275,283 @@
                      "黑妖",
                      "龍騎"
                  ],
-        "id":  68,
-        "effects":  [
-                        "命中 +5",
-                        "額外攻擊 +8"
-                    ],
-        "name":  "古老的劍",
-        "type":  "sword",
         "large":  20,
-        "safenchant":  6,
-        "small":  35
+        "small":  35,
+        "name":  "古老的劍",
+        "gfx":  902,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "騎士"
-                 ],
         "id":  56,
+        "type":  "sword",
         "effects":  [
                         "命中 +2",
                         "額外攻擊 +8",
                         "力量 +2"
                     ],
-        "name":  "製．黑燄之劍",
-        "type":  "sword",
+        "jobs":  [
+                     "騎士"
+                 ],
         "large":  13,
-        "safenchant":  6,
-        "small":  19
+        "small":  19,
+        "name":  "製．黑燄之劍",
+        "gfx":  1016,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "妖精"
-                 ],
         "id":  50,
+        "type":  "sword",
         "effects":  [
                         "命中 +4",
                         "額外攻擊 +5",
                         "力量 +2"
                     ],
-        "name":  "製．赤焰之劍",
-        "type":  "sword",
+        "jobs":  [
+                     "妖精"
+                 ],
         "large":  9,
-        "safenchant":  6,
-        "small":  17
+        "small":  17,
+        "name":  "製．赤焰之劍",
+        "gfx":  1019,
+        "safenchant":  6
     },
     {
+        "id":  57,
+        "type":  "sword",
+        "effects":  [
+                        "命中 +2"
+                    ],
         "jobs":  [
                      "騎士",
                      "龍騎"
                  ],
-        "id":  57,
-        "effects":  [
-                        "命中 +2"
-                    ],
-        "name":  "瑟魯基之劍",
-        "type":  "sword",
         "large":  10,
-        "safenchant":  6,
-        "small":  16
+        "small":  16,
+        "name":  "瑟魯基之劍",
+        "gfx":  112,
+        "safenchant":  6
     },
     {
+        "id":  49,
+        "type":  "sword",
+        "effects":  [
+                        "命中 +1",
+                        "額外攻擊 +2"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "龍騎"
                  ],
-        "id":  49,
-        "effects":  [
-                        "命中 +1",
-                        "額外攻擊 +2"
-                    ],
-        "name":  "武官之刃",
-        "type":  "sword",
         "large":  10,
-        "safenchant":  6,
-        "small":  13
+        "small":  13,
+        "name":  "武官之刃",
+        "gfx":  1894,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "妖精"
-                 ],
         "id":  44,
+        "type":  "sword",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +1",
                         "敏捷 +1",
                         "HP +50"
                     ],
+        "jobs":  [
+                     "妖精"
+                 ],
+        "large":  12,
+        "small":  12,
         "name":  "古代黑暗妖精之劍",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  12
+        "gfx":  1250,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎"
-                 ],
         "id":  42,
+        "type":  "sword",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎"
+                 ],
+        "large":  6,
+        "small":  11,
         "name":  "細劍",
-        "type":  "sword",
-        "large":  6,
-        "safenchant":  6,
-        "small":  11
+        "gfx":  104,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎"
-                 ],
         "id":  43,
+        "type":  "sword",
         "effects":  [
                         "命中 +1"
                     ],
-        "name":  "海賊彎刀",
-        "type":  "sword",
-        "large":  6,
-        "safenchant":  6,
-        "small":  11
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
-        "id":  41,
-        "effects":  [
-                        "命中 +1"
-                    ],
-        "name":  "武士刀",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精"
-                 ],
-        "id":  37,
-        "effects":  [
-
-                    ],
-        "name":  "大馬士革刀",
-        "type":  "sword",
-        "large":  11,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
                  ],
-        "id":  38,
+        "large":  6,
+        "small":  11,
+        "name":  "海賊彎刀",
+        "gfx":  1779,
+        "safenchant":  6
+    },
+    {
+        "id":  41,
+        "type":  "sword",
         "effects":  [
                         "命中 +1"
                     ],
-        "name":  "拉斯塔巴德長劍",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  10
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
-                     "法師",
                      "妖精"
                  ],
-        "id":  32,
+        "large":  12,
+        "small":  10,
+        "name":  "武士刀",
+        "gfx":  58,
+        "safenchant":  6
+    },
+    {
+        "id":  37,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "侵略者之劍",
-        "type":  "sword",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精"
+                 ],
         "large":  11,
-        "safenchant":  6,
-        "small":  9
+        "small":  10,
+        "name":  "大馬士革刀",
+        "gfx":  298,
+        "safenchant":  6
     },
     {
+        "id":  38,
+        "type":  "sword",
+        "effects":  [
+                        "命中 +1"
+                    ],
+        "jobs":  [
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎"
+                 ],
+        "large":  12,
+        "small":  10,
+        "name":  "拉斯塔巴德長劍",
+        "gfx":  1335,
+        "safenchant":  6
+    },
+    {
+        "id":  32,
+        "type":  "sword",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  11,
+        "small":  9,
+        "name":  "侵略者之劍",
+        "gfx":  151,
+        "safenchant":  6
+    },
+    {
         "id":  31,
+        "type":  "sword",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  12,
+        "small":  8,
         "name":  "長劍",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  8
+        "gfx":  2,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  30,
+        "type":  "sword",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  12,
+        "small":  8,
         "name":  "紅騎士之劍",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  8
+        "gfx":  441,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  29,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "銀長劍",
-        "type":  "sword",
-        "large":  12,
-        "safenchant":  6,
-        "small":  8
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  12,
+        "small":  8,
+        "name":  "銀長劍",
+        "gfx":  163,
+        "safenchant":  6
+    },
+    {
         "id":  27,
+        "type":  "sword",
         "effects":  [
 
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
+        "large":  8,
+        "small":  8,
         "name":  "彎刀",
-        "type":  "sword",
-        "large":  8,
-        "safenchant":  6,
-        "small":  8
+        "gfx":  90,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖"
-                 ],
         "id":  112,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "精靈短劍",
-        "type":  "sword",
-        "large":  8,
-        "safenchant":  6,
-        "small":  8
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1481,68 +1559,91 @@
                      "妖精",
                      "黑妖"
                  ],
+        "large":  8,
+        "small":  8,
+        "name":  "精靈短劍",
+        "gfx":  325,
+        "safenchant":  6
+    },
+    {
         "id":  113,
+        "type":  "sword",
         "effects":  [
                         "力量 +-1",
                         "敏捷 +1",
                         "精神 +-1",
                         "HP +-15"
                     ],
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖"
+                 ],
+        "large":  8,
+        "small":  8,
         "name":  "敏捷精靈短劍",
-        "type":  "sword",
-        "large":  8,
-        "safenchant":  6,
-        "small":  8
+        "gfx":  325,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  26,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "小侏儒短劍",
-        "type":  "sword",
-        "large":  8,
-        "safenchant":  6,
-        "small":  7
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  8,
+        "small":  7,
+        "name":  "小侏儒短劍",
+        "gfx":  103,
+        "safenchant":  6
+    },
+    {
         "id":  25,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "銀劍",
-        "type":  "sword",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
         "large":  7,
-        "safenchant":  6,
-        "small":  7
+        "small":  7,
+        "name":  "銀劍",
+        "gfx":  156,
+        "safenchant":  6
     },
     {
+        "id":  206,
+        "type":  "sword",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "黑妖"
                  ],
-        "id":  206,
+        "large":  8,
+        "small":  7,
+        "name":  "黑暗精靈之劍",
+        "gfx":  1145,
+        "safenchant":  0
+    },
+    {
+        "id":  21,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "黑暗精靈之劍",
-        "type":  "sword",
-        "large":  8,
-        "safenchant":  0,
-        "small":  7
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1551,143 +1652,152 @@
                      "黑妖",
                      "龍騎"
                  ],
-        "id":  21,
-        "effects":  [
-
-                    ],
-        "name":  "歐西斯短劍",
-        "type":  "sword",
         "large":  4,
-        "safenchant":  6,
-        "small":  4
+        "small":  4,
+        "name":  "歐西斯短劍",
+        "gfx":  105,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
         "id":  23,
+        "type":  "sword",
         "effects":  [
 
                     ],
-        "name":  "闊劍",
-        "type":  "sword",
-        "large":  6,
-        "safenchant":  6,
-        "small":  4
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "法師",
                      "妖精"
                  ],
+        "large":  6,
+        "small":  4,
+        "name":  "闊劍",
+        "gfx":  21,
+        "safenchant":  6
+    },
+    {
         "id":  22,
+        "type":  "sword",
         "effects":  [
                         "命中 +10"
                     ],
-        "name":  "鎖子甲破壞者",
-        "type":  "sword",
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ],
         "large":  5,
-        "safenchant":  6,
-        "small":  4
+        "small":  4,
+        "name":  "鎖子甲破壞者",
+        "gfx":  276,
+        "safenchant":  6
     },
     {
+        "id":  18,
+        "type":  "sword",
+        "effects":  [
+                        "命中 +5"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖"
                  ],
-        "id":  18,
-        "effects":  [
-                        "命中 +5"
-                    ],
-        "name":  "受封印 被遺忘的劍",
-        "type":  "sword",
         "large":  2,
-        "safenchant":  -1,
-        "small":  3
+        "small":  3,
+        "name":  "受封印 被遺忘的劍",
+        "gfx":  103,
+        "safenchant":  -1
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士"
-                 ],
         "id":  148,
+        "type":  "tohandblunt",
         "effects":  [
 
                     ],
-        "name":  "巨斧",
-        "type":  "tohandblunt",
-        "large":  26,
-        "safenchant":  6,
-        "small":  20
-    },
-    {
-        "jobs":  [
-                     "騎士"
-                 ],
-        "id":  145,
-        "effects":  [
-
-                    ],
-        "name":  "狂戰士斧",
-        "type":  "tohandblunt",
-        "large":  19,
-        "safenchant":  6,
-        "small":  19
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士"
                  ],
-        "id":  144,
+        "large":  26,
+        "small":  20,
+        "name":  "巨斧",
+        "gfx":  171,
+        "safenchant":  6
+    },
+    {
+        "id":  145,
+        "type":  "tohandblunt",
         "effects":  [
 
                     ],
-        "name":  "侏儒鐵斧",
-        "type":  "tohandblunt",
-        "large":  24,
-        "safenchant":  6,
-        "small":  18
+        "jobs":  [
+                     "騎士"
+                 ],
+        "large":  19,
+        "small":  19,
+        "name":  "狂戰士斧",
+        "gfx":  439,
+        "safenchant":  6
     },
     {
+        "id":  144,
+        "type":  "tohandblunt",
+        "effects":  [
+
+                    ],
+        "jobs":  [
+                     "王族",
+                     "騎士"
+                 ],
+        "large":  24,
+        "small":  18,
+        "name":  "侏儒鐵斧",
+        "gfx":  172,
+        "safenchant":  6
+    },
+    {
+        "id":  143,
+        "type":  "tohandblunt",
+        "effects":  [
+
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精"
                  ],
-        "id":  143,
+        "large":  18,
+        "small":  18,
+        "name":  "戰斧",
+        "gfx":  9,
+        "safenchant":  6
+    },
+    {
+        "id":  142,
+        "type":  "tohandblunt",
         "effects":  [
 
                     ],
-        "name":  "戰斧",
-        "type":  "tohandblunt",
-        "large":  18,
-        "safenchant":  6,
-        "small":  18
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士"
                  ],
-        "id":  142,
+        "large":  24,
+        "small":  17,
+        "name":  "銀斧",
+        "gfx":  173,
+        "safenchant":  6
+    },
+    {
+        "id":  141,
+        "type":  "tohandblunt",
         "effects":  [
 
                     ],
-        "name":  "銀斧",
-        "type":  "tohandblunt",
-        "large":  24,
-        "safenchant":  6,
-        "small":  17
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1695,145 +1805,149 @@
                      "龍騎",
                      "幻術"
                  ],
-        "id":  141,
-        "effects":  [
-
-                    ],
-        "name":  "戰錘",
-        "type":  "tohandblunt",
         "large":  19,
-        "safenchant":  6,
-        "small":  17
+        "small":  17,
+        "name":  "戰錘",
+        "gfx":  119,
+        "safenchant":  6
     },
     {
-        "jobs":  [
-                     "法師",
-                     "幻術"
-                 ],
         "id":  277,
+        "type":  "tohandstaff",
         "effects":  [
                         "智力 +2",
                         "精神 +2",
                         "魔攻 +10"
                     ],
-        "name":  "古老的法杖",
-        "type":  "tohandstaff",
-        "large":  15,
-        "safenchant":  6,
-        "small":  15
-    },
-    {
         "jobs":  [
                      "法師",
                      "幻術"
                  ],
+        "large":  15,
+        "small":  15,
+        "name":  "古老的法杖",
+        "gfx":  6121,
+        "safenchant":  6
+    },
+    {
         "id":  132,
+        "type":  "tohandstaff",
         "effects":  [
 
                     ],
-        "name":  "神官魔杖",
-        "type":  "tohandstaff",
-        "large":  9,
-        "safenchant":  6,
-        "small":  9
-    },
-    {
         "jobs":  [
                      "法師",
                      "幻術"
                  ],
+        "large":  9,
+        "small":  9,
+        "name":  "神官魔杖",
+        "gfx":  1901,
+        "safenchant":  6
+    },
+    {
         "id":  134,
+        "type":  "tohandstaff",
         "effects":  [
                         "命中 +15",
                         "額外攻擊 +10",
                         "智力 +2",
                         "魔攻 +10"
                     ],
-        "name":  "聖晶魔杖",
-        "type":  "tohandstaff",
+        "jobs":  [
+                     "法師",
+                     "幻術"
+                 ],
         "large":  5,
-        "safenchant":  0,
-        "small":  5
+        "small":  5,
+        "name":  "聖晶魔杖",
+        "gfx":  1953,
+        "safenchant":  0
     },
     {
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "龍騎"
-                 ],
         "id":  67,
+        "type":  "tohandsword",
         "effects":  [
                         "命中 +3",
                         "額外攻擊 +15"
                     ],
-        "name":  "古老的巨劍",
-        "type":  "tohandsword",
-        "large":  45,
-        "safenchant":  6,
-        "small":  27
-    },
-    {
         "jobs":  [
                      "王族",
                      "騎士",
                      "龍騎"
                  ],
+        "large":  45,
+        "small":  27,
+        "name":  "古老的巨劍",
+        "gfx":  897,
+        "safenchant":  6
+    },
+    {
         "id":  64,
+        "type":  "tohandsword",
         "effects":  [
                         "額外攻擊 +3"
                     ],
-        "name":  "巨劍",
-        "type":  "tohandsword",
-        "large":  17,
-        "safenchant":  6,
-        "small":  20
-    },
-    {
         "jobs":  [
+                     "王族",
                      "騎士",
                      "龍騎"
                  ],
+        "large":  17,
+        "small":  20,
+        "name":  "巨劍",
+        "gfx":  463,
+        "safenchant":  6
+    },
+    {
         "id":  62,
+        "type":  "tohandsword",
         "effects":  [
                         "命中 +1",
                         "額外攻擊 +5"
                     ],
-        "name":  "武官雙手劍",
-        "type":  "tohandsword",
+        "jobs":  [
+                     "騎士",
+                     "龍騎"
+                 ],
         "large":  23,
-        "safenchant":  6,
-        "small":  19
+        "small":  19,
+        "name":  "武官雙手劍",
+        "gfx":  1893,
+        "safenchant":  6
     },
     {
+        "id":  52,
+        "type":  "tohandsword",
+        "effects":  [
+                        "額外攻擊 +3"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士"
                  ],
-        "id":  52,
-        "effects":  [
-                        "額外攻擊 +3"
-                    ],
-        "name":  "雙手劍",
-        "type":  "tohandsword",
         "large":  21,
-        "safenchant":  6,
-        "small":  17
+        "small":  17,
+        "name":  "雙手劍",
+        "gfx":  4,
+        "safenchant":  6
     },
     {
+        "id":  17,
+        "type":  "tohandsword",
+        "effects":  [
+                        "命中 +3",
+                        "額外攻擊 +3"
+                    ],
         "jobs":  [
                      "王族",
                      "騎士",
                      "龍騎"
                  ],
-        "id":  17,
-        "effects":  [
-                        "命中 +3",
-                        "額外攻擊 +3"
-                    ],
-        "name":  "受封印 被遺忘的巨劍",
-        "type":  "tohandsword",
         "large":  6,
-        "safenchant":  -1,
-        "small":  5
+        "small":  5,
+        "name":  "受封印 被遺忘的巨劍",
+        "gfx":  90,
+        "safenchant":  -1
     }
 ]

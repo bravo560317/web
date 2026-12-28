@@ -1,27 +1,14 @@
 ﻿[
     {
-        "id":  20269,
-        "name":  "骷髏項鏈",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  20263,
-        "name":  "妖魔戰士護身符",
-        "ac":  0,
+                    ],
+        "id":  20269,
+        "ac":  -2,
+        "name":  "骷髏項鏈",
+        "type":  "amulet",
+        "gfx":  1769,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -30,17 +17,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +20"
-                    ]
-    },
-    {
-        "id":  20268,
-        "name":  "體質項鏈",
+                    ],
+        "id":  20263,
         "ac":  0,
+        "name":  "妖魔戰士護身符",
+        "type":  "amulet",
+        "gfx":  1193,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -49,17 +37,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "體質 +1"
-                    ]
-    },
-    {
-        "id":  20266,
-        "name":  "智力項鏈",
+                    ],
+        "id":  20268,
         "ac":  0,
+        "name":  "體質項鏈",
+        "type":  "amulet",
+        "gfx":  1189,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -68,17 +57,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "智力 +1"
-                    ]
-    },
-    {
-        "id":  20267,
-        "name":  "精神項鏈",
+                    ],
+        "id":  20266,
         "ac":  0,
+        "name":  "智力項鏈",
+        "type":  "amulet",
+        "gfx":  1190,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -87,17 +77,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "精神 +1"
-                    ]
-    },
-    {
-        "id":  20264,
-        "name":  "力量項鏈",
+                    ],
+        "id":  20267,
         "ac":  0,
+        "name":  "精神項鏈",
+        "type":  "amulet",
+        "gfx":  1191,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -106,17 +97,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1"
-                    ]
-    },
-    {
-        "id":  20256,
-        "name":  "敏捷項鏈",
+                    ],
+        "id":  20264,
         "ac":  0,
+        "name":  "力量項鏈",
+        "type":  "amulet",
+        "gfx":  1187,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -125,17 +117,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1"
-                    ]
-    },
-    {
-        "id":  20254,
-        "name":  "魅力項鏈",
+                    ],
+        "id":  20256,
         "ac":  0,
+        "name":  "敏捷項鏈",
+        "type":  "amulet",
+        "gfx":  1188,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -144,115 +137,122 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "amulet",
-        "effects":  [
-                        "魅力 +1"
-                    ]
+                 ]
     },
     {
-        "id":  21892,
-        "name":  "古老的金屬盔甲",
-        "ac":  -16,
+        "effects":  [
+                        "魅力 +1"
+                    ],
+        "id":  20254,
+        "ac":  0,
+        "name":  "魅力項鏈",
+        "type":  "amulet",
+        "gfx":  1192,
+        "safenchant":  -1,
         "jobs":  [
-                     "騎士"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "回血 +12",
                         "回魔 +2"
-                    ]
-    },
-    {
-        "id":  21909,
-        "name":  "黑暗執行盔甲",
-        "ac":  -15,
+                    ],
+        "id":  21892,
+        "ac":  -16,
+        "name":  "古老的金屬盔甲",
+        "type":  "armor",
+        "gfx":  899,
+        "safenchant":  6,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1",
                         "HP +50",
                         "MP +5",
                         "回血 +3"
-                    ]
+                    ],
+        "id":  21909,
+        "ac":  -15,
+        "name":  "黑暗執行盔甲",
+        "type":  "armor",
+        "gfx":  2282,
+        "safenchant":  6,
+        "jobs":  [
+                     "騎士"
+                 ]
     },
     {
-        "id":  21891,
-        "name":  "古老的鱗甲",
-        "ac":  -14,
-        "jobs":  [
-                     "王族",
-                     "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
         "effects":  [
                         "回血 +6",
                         "回魔 +6"
-                    ]
+                    ],
+        "id":  21891,
+        "ac":  -14,
+        "name":  "古老的鱗甲",
+        "type":  "armor",
+        "gfx":  901,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "龍騎"
+                 ]
     },
     {
-        "id":  21889,
-        "name":  "古老的皮盔甲",
-        "ac":  -14,
-        "jobs":  [
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
         "effects":  [
                         "回血 +4",
                         "回魔 +8"
-                    ]
-    },
-    {
-        "id":  21890,
-        "name":  "古老的長袍",
-        "ac":  -12,
-        "jobs":  [
-                     "法師",
-                     "幻術"
-                 ],
-        "safenchant":  6,
+                    ],
+        "id":  21889,
+        "ac":  -14,
+        "name":  "古老的皮盔甲",
         "type":  "armor",
-        "effects":  [
-                        "回血 +1",
-                        "回魔 +12"
-                    ]
-    },
-    {
-        "id":  20108,
-        "name":  "古代風龍鱗盔甲",
-        "ac":  -11,
+        "gfx":  898,
+        "safenchant":  6,
         "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
                      "妖精",
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
+                 ]
+    },
+    {
+        "effects":  [
+                        "回血 +1",
+                        "回魔 +12"
+                    ],
+        "id":  21890,
+        "ac":  -12,
+        "name":  "古老的長袍",
         "type":  "armor",
+        "gfx":  900,
+        "safenchant":  6,
+        "jobs":  [
+                     "法師",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "回血 +5",
                         "回魔 +5",
                         "風屬性 +50"
-                    ]
-    },
-    {
-        "id":  20130,
-        "name":  "古代地龍鱗盔甲",
+                    ],
+        "id":  20108,
         "ac":  -11,
+        "name":  "古代風龍鱗盔甲",
+        "type":  "armor",
+        "gfx":  542,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -261,19 +261,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "回血 +5",
                         "回魔 +5",
                         "地屬性 +50"
-                    ]
-    },
-    {
-        "id":  20153,
-        "name":  "古代水龍鱗盔甲",
+                    ],
+        "id":  20130,
         "ac":  -11,
+        "name":  "古代地龍鱗盔甲",
+        "type":  "armor",
+        "gfx":  540,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -282,19 +283,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "回血 +5",
                         "回魔 +5",
                         "水屬性 +50"
-                    ]
-    },
-    {
-        "id":  20119,
-        "name":  "古代火龍鱗盔甲",
+                    ],
+        "id":  20153,
         "ac":  -11,
+        "name":  "古代水龍鱗盔甲",
+        "type":  "armor",
+        "gfx":  539,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -303,98 +305,124 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "回血 +5",
                         "回魔 +5",
                         "火屬性 +50"
-                    ]
+                    ],
+        "id":  20119,
+        "ac":  -11,
+        "name":  "古代火龍鱗盔甲",
+        "type":  "armor",
+        "gfx":  541,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
-        "id":  21914,
-        "name":  "金屬蜈蚣皮盔甲",
-        "ac":  -8,
-        "jobs":  [
-                     "騎士",
-                     "黑妖",
-                     "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21914,
+        "ac":  -8,
+        "name":  "金屬蜈蚣皮盔甲",
+        "type":  "armor",
+        "gfx":  1509,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士",
+                     "黑妖",
+                     "龍騎"
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
         "id":  21906,
-        "name":  "水晶盔甲",
         "ac":  -8,
+        "name":  "水晶盔甲",
+        "type":  "armor",
+        "gfx":  22,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20154,
+        "ac":  -7,
         "name":  "金屬盔甲",
-        "ac":  -7,
+        "type":  "armor",
+        "gfx":  73,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20091,
-        "name":  "鋼鐵金屬盔甲",
         "ac":  -7,
+        "name":  "鋼鐵金屬盔甲",
+        "type":  "armor",
+        "gfx":  510,
+        "safenchant":  4,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20129,
-        "name":  "神官法袍",
-        "ac":  -6,
-        "jobs":  [
-                     "王族",
-                     "法師",
-                     "妖精",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
         "effects":  [
                         "HP +10",
                         "回魔 +5"
-                    ]
+                    ],
+        "id":  20129,
+        "ac":  -6,
+        "name":  "神官法袍",
+        "type":  "armor",
+        "gfx":  1902,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20126,
-        "name":  "象牙塔皮盔甲",
         "ac":  -6,
+        "name":  "象牙塔皮盔甲",
+        "type":  "armor",
+        "gfx":  299,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -403,114 +431,101 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20149,
-        "name":  "青銅盔甲",
         "ac":  -6,
+        "name":  "青銅盔甲",
+        "type":  "armor",
+        "gfx":  32,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20138,
-        "name":  "精靈金屬盔甲",
         "ac":  -6,
+        "name":  "精靈金屬盔甲",
+        "type":  "armor",
+        "gfx":  275,
+        "safenchant":  6,
         "jobs":  [
                      "騎士",
                      "妖精",
                      "黑妖"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20115,
-        "name":  "籐甲",
         "ac":  -6,
+        "name":  "籐甲",
+        "type":  "armor",
+        "gfx":  102,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
         "id":  21897,
-        "name":  "拉斯塔巴德鏈甲",
         "ac":  -6,
+        "name":  "拉斯塔巴德鏈甲",
+        "type":  "armor",
+        "gfx":  1329,
+        "safenchant":  4,
         "jobs":  [
                      "騎士",
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
-        "id":  21908,
-        "name":  "黑暗披肩",
-        "ac":  -5,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +3"
-                    ]
+                    ],
+        "id":  21908,
+        "ac":  -5,
+        "name":  "黑暗披肩",
+        "type":  "armor",
+        "gfx":  1077,
+        "safenchant":  6,
+        "jobs":  [
+                     "黑妖"
+                 ]
     },
     {
-        "id":  21913,
-        "name":  "藍海賊皮盔甲",
-        "ac":  -5,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
-        "id":  20424,
-        "name":  "抗魔法鏈甲(刻印)",
+                    ],
+        "id":  21913,
         "ac":  -5,
+        "name":  "藍海賊皮盔甲",
+        "type":  "armor",
+        "gfx":  1768,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -519,34 +534,56 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-                        "魔防 +4"
-                    ]
+                 ]
     },
     {
-        "id":  20137,
-        "name":  "精靈鏈甲",
+        "effects":  [
+                        "魔防 +4"
+                    ],
+        "id":  20424,
         "ac":  -5,
+        "name":  "抗魔法鏈甲(刻印)",
+        "type":  "armor",
+        "gfx":  1201,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20137,
+        "ac":  -5,
+        "name":  "精靈鏈甲",
+        "type":  "armor",
+        "gfx":  281,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20125,
+        "ac":  -5,
         "name":  "鏈甲",
-        "ac":  -5,
+        "type":  "armor",
+        "gfx":  26,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -554,17 +591,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20124,
-        "name":  "骷髏盔甲",
         "ac":  -5,
+        "name":  "骷髏盔甲",
+        "type":  "armor",
+        "gfx":  448,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -573,87 +611,39 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20110,
-        "name":  "抗魔法鏈甲",
-        "ac":  -5,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "魔防 +4"
-                    ]
-    },
-    {
-        "id":  20113,
-        "name":  "武官護鎧",
-        "ac":  -4,
+                    ],
+        "id":  20110,
+        "ac":  -5,
+        "name":  "抗魔法鏈甲",
+        "type":  "armor",
+        "gfx":  1201,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
+                     "法師",
                      "妖精",
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "回血 +3"
-                    ]
-    },
-    {
-        "id":  20139,
-        "name":  "精靈護胸金屬板",
+                    ],
+        "id":  20113,
         "ac":  -4,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精",
-                     "黑妖"
-                 ],
+        "name":  "武官護鎧",
+        "type":  "armor",
+        "gfx":  1895,
         "safenchant":  6,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20136,
-        "name":  "歐西斯鏈甲",
-        "ac":  -4,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精",
-                     "黑妖"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20122,
-        "name":  "鱗甲",
-        "ac":  -4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -661,51 +651,109 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21905,
-        "name":  "喚獸師長袍",
+        "effects":  [
+
+                    ],
+        "id":  20139,
         "ac":  -4,
-        "jobs":  [
-                     "法師",
-                     "幻術"
-                 ],
-        "safenchant":  4,
+        "name":  "精靈護胸金屬板",
         "type":  "armor",
+        "gfx":  302,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "黑妖"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20136,
+        "ac":  -4,
+        "name":  "歐西斯鏈甲",
+        "type":  "armor",
+        "gfx":  443,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "黑妖"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20122,
+        "ac":  -4,
+        "name":  "鱗甲",
+        "type":  "armor",
+        "gfx":  89,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +60",
                         "MP +5",
                         "回血 +1",
                         "回魔 +5"
-                    ]
+                    ],
+        "id":  21905,
+        "ac":  -4,
+        "name":  "喚獸師長袍",
+        "type":  "armor",
+        "gfx":  1522,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +15",
+                        "回血 +1",
+                        "回魔 +5"
+                    ],
         "id":  21904,
+        "ac":  -4,
         "name":  "黑法師長袍",
-        "ac":  -4,
+        "type":  "armor",
+        "gfx":  1486,
+        "safenchant":  4,
         "jobs":  [
                      "法師",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-                        "HP +50",
-                        "MP +15",
-                        "回血 +1",
-                        "回魔 +5"
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
         "id":  21896,
-        "name":  "拉斯塔巴德銀釘皮盔甲",
         "ac":  -4,
+        "name":  "拉斯塔巴德銀釘皮盔甲",
+        "type":  "armor",
+        "gfx":  1327,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -714,57 +762,58 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
-        "id":  21895,
-        "name":  "拉斯塔巴德長袍",
-        "ac":  -4,
-        "jobs":  [
-                     "法師",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1",
                         "回魔 +5"
-                    ]
+                    ],
+        "id":  21895,
+        "ac":  -4,
+        "name":  "拉斯塔巴德長袍",
+        "type":  "armor",
+        "gfx":  1330,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師",
+                     "幻術"
+                 ]
     },
     {
-        "id":  21893,
-        "name":  "黑暗棲林者盔甲",
-        "ac":  -4,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "HP +50",
                         "MP +15",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21893,
+        "ac":  -4,
+        "name":  "黑暗棲林者盔甲",
+        "type":  "armor",
+        "gfx":  1490,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20145,
+        "ac":  -3,
         "name":  "硬皮背心",
-        "ac":  -3,
+        "type":  "armor",
+        "gfx":  285,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -773,17 +822,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20147,
+        "ac":  -3,
         "name":  "銀釘皮甲",
-        "ac":  -3,
+        "type":  "armor",
+        "gfx":  109,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -792,17 +842,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20096,
+        "ac":  -3,
         "name":  "環甲",
-        "ac":  -3,
+        "type":  "armor",
+        "gfx":  86,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -811,17 +862,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20097,
-        "name":  "木甲",
         "ac":  -3,
+        "name":  "木甲",
+        "type":  "armor",
+        "gfx":  109,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -830,41 +882,23 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20111,
-        "name":  "法師長袍",
         "ac":  -3,
+        "name":  "法師長袍",
+        "type":  "armor",
+        "gfx":  527,
+        "safenchant":  4,
         "jobs":  [
                      "法師"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21901,
-        "name":  "曼波外套",
-        "ac":  -3,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "力量 +-1",
                         "魅力 +2",
@@ -872,12 +906,13 @@
                         "MP +5",
                         "回血 +1",
                         "寒冰耐性 +40"
-                    ]
-    },
-    {
-        "id":  21894,
-        "name":  "拉斯塔巴德皮盔甲",
+                    ],
+        "id":  21901,
         "ac":  -3,
+        "name":  "曼波外套",
+        "type":  "armor",
+        "gfx":  1630,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -886,19 +921,40 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21894,
+        "ac":  -3,
+        "name":  "拉斯塔巴德皮盔甲",
+        "type":  "armor",
+        "gfx":  1337,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20148,
+        "ac":  -2,
         "name":  "銀釘皮背心",
-        "ac":  -2,
+        "type":  "armor",
+        "gfx":  284,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -907,17 +963,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20135,
-        "name":  "歐西斯環甲",
         "ac":  -2,
+        "name":  "歐西斯環甲",
+        "type":  "armor",
+        "gfx":  442,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -926,36 +983,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20114,
-        "name":  "綿質長袍",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
         "effects":  [
                         "魔防 +4"
-                    ]
-    },
-    {
-        "id":  20089,
-        "name":  "小籐甲",
+                    ],
+        "id":  20114,
         "ac":  -2,
+        "name":  "綿質長袍",
+        "type":  "armor",
+        "gfx":  287,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -964,74 +1003,99 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
+        "id":  20089,
+        "ac":  -2,
+        "name":  "小籐甲",
+        "type":  "armor",
+        "gfx":  51,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
         "id":  20143,
-        "name":  "受封印 被遺忘的金屬盔甲",
         "ac":  -1,
+        "name":  "受封印 被遺忘的金屬盔甲",
+        "type":  "armor",
+        "gfx":  443,
+        "safenchant":  -1,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20142,
-        "name":  "受封印 被遺忘的鱗甲",
         "ac":  -1,
+        "name":  "受封印 被遺忘的鱗甲",
+        "type":  "armor",
+        "gfx":  89,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "龍騎"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20141,
-        "name":  "受封印 被遺忘的長袍",
         "ac":  -1,
+        "name":  "受封印 被遺忘的長袍",
+        "type":  "armor",
+        "gfx":  51,
+        "safenchant":  -1,
         "jobs":  [
                      "法師",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20140,
-        "name":  "受封印 被遺忘的皮盔甲",
         "ac":  -1,
+        "name":  "受封印 被遺忘的皮盔甲",
+        "type":  "armor",
+        "gfx":  442,
+        "safenchant":  -1,
         "jobs":  [
                      "妖精",
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20090,
-        "name":  "皮背心",
         "ac":  -1,
+        "name":  "皮背心",
+        "type":  "armor",
+        "gfx":  301,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1040,64 +1104,48 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "armor",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21975,
-        "name":  "黑暗腰帶",
-        "ac":  -1,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
         "effects":  [
                         "敏捷 +3"
-                    ]
+                    ],
+        "id":  21975,
+        "ac":  -1,
+        "name":  "黑暗腰帶",
+        "type":  "belt",
+        "gfx":  1916,
+        "safenchant":  -1,
+        "jobs":  [
+                     "黑妖"
+                 ]
     },
     {
-        "id":  20318,
-        "name":  "勇敢皮帶",
-        "ac":  -1,
-        "jobs":  [
-                     "騎士"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
         "effects":  [
                         "HP +30"
-                    ]
+                    ],
+        "id":  20318,
+        "ac":  -1,
+        "name":  "勇敢皮帶",
+        "type":  "belt",
+        "gfx":  1009,
+        "safenchant":  -1,
+        "jobs":  [
+                     "騎士"
+                 ]
     },
     {
-        "id":  21971,
-        "name":  "光明身體腰帶",
-        "ac":  0,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
         "effects":  [
                         "HP +100",
                         "回血 +2",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  21972,
-        "name":  "光明靈魂腰帶",
+                    ],
+        "id":  21971,
         "ac":  0,
+        "name":  "光明身體腰帶",
+        "type":  "belt",
+        "gfx":  1168,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1106,21 +1154,22 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +50",
                         "回血 +1",
                         "回魔 +1",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  21973,
-        "name":  "光明精神腰帶",
+                    ],
+        "id":  21972,
         "ac":  0,
+        "name":  "光明靈魂腰帶",
+        "type":  "belt",
+        "gfx":  1170,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1129,55 +1178,58 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "MP +100",
                         "回魔 +2",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  20321,
-        "name":  "多羅皮帶",
+                    ],
+        "id":  21973,
         "ac":  0,
+        "name":  "光明精神腰帶",
+        "type":  "belt",
+        "gfx":  1169,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
+                     "法師",
                      "妖精",
                      "黑妖",
+                     "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "負重減輕 20%"
-                    ]
-    },
-    {
-        "id":  20317,
-        "name":  "歐吉皮帶",
+                    ],
+        "id":  20321,
         "ac":  0,
+        "name":  "多羅皮帶",
+        "type":  "belt",
+        "gfx":  699,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
-                     "法師",
                      "妖精",
                      "黑妖",
-                     "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "負重減輕 40%"
-                    ]
-    },
-    {
-        "id":  20319,
-        "name":  "精神腰帶",
+                    ],
+        "id":  20317,
         "ac":  0,
+        "name":  "歐吉皮帶",
+        "type":  "belt",
+        "gfx":  697,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1186,17 +1238,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "MP +50"
-                    ]
-    },
-    {
-        "id":  20316,
-        "name":  "靈魂腰帶",
+                    ],
+        "id":  20319,
         "ac":  0,
+        "name":  "精神腰帶",
+        "type":  "belt",
+        "gfx":  635,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1205,18 +1258,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +25",
                         "MP +25"
-                    ]
-    },
-    {
-        "id":  20312,
-        "name":  "身體腰帶",
+                    ],
+        "id":  20316,
         "ac":  0,
+        "name":  "靈魂腰帶",
+        "type":  "belt",
+        "gfx":  636,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1225,17 +1279,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50"
-                    ]
-    },
-    {
-        "id":  20308,
-        "name":  "小型精神腰帶",
+                    ],
+        "id":  20312,
         "ac":  0,
+        "name":  "身體腰帶",
+        "type":  "belt",
+        "gfx":  634,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1244,17 +1299,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "MP +30"
-                    ]
-    },
-    {
-        "id":  20307,
-        "name":  "小型靈魂腰帶",
+                    ],
+        "id":  20308,
         "ac":  0,
+        "name":  "小型精神腰帶",
+        "type":  "belt",
+        "gfx":  632,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1263,18 +1319,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +15",
                         "MP +15"
-                    ]
-    },
-    {
-        "id":  20306,
-        "name":  "小型身體腰帶",
+                    ],
+        "id":  20307,
         "ac":  0,
+        "name":  "小型靈魂腰帶",
+        "type":  "belt",
+        "gfx":  633,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1283,36 +1340,58 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "belt",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +30"
-                    ]
-    },
-    {
-        "id":  20206,
-        "name":  "象牙塔皮涼鞋",
-        "ac":  -3,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
+                    ],
+        "id":  20306,
+        "ac":  0,
+        "name":  "小型身體腰帶",
+        "type":  "belt",
+        "gfx":  631,
         "safenchant":  -1,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
+        "id":  20206,
+        "ac":  -3,
+        "name":  "象牙塔皮涼鞋",
+        "type":  "boots",
+        "gfx":  447,
+        "safenchant":  -1,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
         "id":  20426,
+        "ac":  -3,
         "name":  "鋼鐵長靴(刻印)",
-        "ac":  -3,
+        "type":  "boots",
+        "gfx":  509,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1321,17 +1400,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20194,
-        "name":  "鋼鐵長靴",
         "ac":  -3,
+        "name":  "鋼鐵長靴",
+        "type":  "boots",
+        "gfx":  509,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1340,32 +1420,36 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
         "id":  21987,
-        "name":  "黑暗妖精長靴",
         "ac":  -2,
+        "name":  "黑暗妖精長靴",
+        "type":  "boots",
+        "gfx":  1052,
+        "safenchant":  6,
         "jobs":  [
                      "黑妖"
-                 ],
-        "safenchant":  6,
-        "type":  "boots",
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
+                    ],
         "id":  21943,
-        "name":  "藍海賊長靴",
         "ac":  -2,
+        "name":  "藍海賊長靴",
+        "type":  "boots",
+        "gfx":  1766,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1374,219 +1458,37 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
-        "id":  21942,
-        "name":  "黑暗長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  6,
-        "type":  "boots",
         "effects":  [
                         "敏捷 +1",
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
-        "id":  21940,
-        "name":  "深水長靴",
+                    ],
+        "id":  21942,
         "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
+        "name":  "黑暗長靴",
         "type":  "boots",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
-    },
-    {
-        "id":  21937,
-        "name":  "拉斯塔巴德長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
-    },
-    {
-        "id":  21936,
-        "name":  "黑暗棲林者長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-                        "HP +80",
-                        "MP +5",
-                        "回血 +1"
-                    ]
-    },
-    {
-        "id":  20201,
-        "name":  "武官長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎"
-                 ],
+        "gfx":  1093,
         "safenchant":  6,
-        "type":  "boots",
-        "effects":  [
-                        "HP +20"
-                    ]
-    },
-    {
-        "id":  20208,
-        "name":  "神官長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "法師",
-                     "妖精",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "boots",
-        "effects":  [
-                        "HP +5"
-                    ]
-    },
-    {
-        "id":  20192,
-        "name":  "皮長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20205,
-        "name":  "長靴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20213,
-        "name":  "短統靴",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20193,
-        "name":  "皮涼鞋",
-        "ac":  0,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "boots",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  21882,
-        "name":  "黑暗鬥篷",
-        "ac":  -3,
         "jobs":  [
                      "黑妖"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-                        "HP +80",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
-        "id":  21879,
-        "name":  "黑虎皮斗篷",
-        "ac":  -3,
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
+        "id":  21940,
+        "ac":  -2,
+        "name":  "深水長靴",
+        "type":  "boots",
+        "gfx":  704,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1595,19 +1497,192 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
+        "id":  21937,
+        "ac":  -2,
+        "name":  "拉斯塔巴德長靴",
+        "type":  "boots",
+        "gfx":  1325,
         "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +80",
+                        "MP +5",
+                        "回血 +1"
+                    ],
+        "id":  21936,
+        "ac":  -2,
+        "name":  "黑暗棲林者長靴",
+        "type":  "boots",
+        "gfx":  1489,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎"
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +20"
+                    ],
+        "id":  20201,
+        "ac":  -2,
+        "name":  "武官長靴",
+        "type":  "boots",
+        "gfx":  1899,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎"
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +5"
+                    ],
+        "id":  20208,
+        "ac":  -2,
+        "name":  "神官長靴",
+        "type":  "boots",
+        "gfx":  1906,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20192,
+        "ac":  -2,
+        "name":  "皮長靴",
+        "type":  "boots",
+        "gfx":  461,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20205,
+        "ac":  -2,
+        "name":  "長靴",
+        "type":  "boots",
+        "gfx":  435,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20213,
+        "ac":  -1,
+        "name":  "短統靴",
+        "type":  "boots",
+        "gfx":  65,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20193,
+        "ac":  0,
+        "name":  "皮涼鞋",
+        "type":  "boots",
+        "gfx":  452,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +80",
+                        "MP +5",
+                        "回血 +1"
+                    ],
+        "id":  21882,
+        "ac":  -3,
+        "name":  "黑暗鬥篷",
         "type":  "cloak",
+        "gfx":  1074,
+        "safenchant":  4,
+        "jobs":  [
+                     "黑妖"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +3"
-                    ]
-    },
-    {
-        "id":  21869,
-        "name":  "地屬性 斗篷",
+                    ],
+        "id":  21879,
         "ac":  -3,
+        "name":  "黑虎皮斗篷",
+        "type":  "cloak",
+        "gfx":  1510,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1616,18 +1691,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
+                 ]
+    },
+    {
         "effects":  [
                         "回魔 +2",
                         "地屬性 +10"
-                    ]
-    },
-    {
-        "id":  21873,
-        "name":  "水屬性 斗篷",
+                    ],
+        "id":  21869,
         "ac":  -3,
+        "name":  "地屬性 斗篷",
+        "type":  "cloak",
+        "gfx":  1081,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1636,18 +1712,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
+                 ]
+    },
+    {
         "effects":  [
                         "回魔 +2",
                         "水屬性 +10"
-                    ]
-    },
-    {
-        "id":  21883,
-        "name":  "火屬性 斗篷",
+                    ],
+        "id":  21873,
         "ac":  -3,
+        "name":  "水屬性 斗篷",
+        "type":  "cloak",
+        "gfx":  1092,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1656,18 +1733,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
+                 ]
+    },
+    {
         "effects":  [
                         "回魔 +2",
                         "火屬性 +10"
-                    ]
-    },
-    {
-        "id":  21875,
-        "name":  "風屬性 斗篷",
+                    ],
+        "id":  21883,
         "ac":  -3,
+        "name":  "火屬性 斗篷",
+        "type":  "cloak",
+        "gfx":  1082,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1676,18 +1754,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
+                 ]
+    },
+    {
         "effects":  [
                         "回魔 +2",
                         "風屬性 +10"
-                    ]
-    },
-    {
-        "id":  20063,
-        "name":  "保護者斗篷",
+                    ],
+        "id":  21875,
         "ac":  -3,
+        "name":  "風屬性 斗篷",
+        "type":  "cloak",
+        "gfx":  1094,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1696,59 +1775,68 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21985,
-        "name":  "黑暗妖精斗篷",
-        "ac":  -2,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  6,
+        "effects":  [
+
+                    ],
+        "id":  20063,
+        "ac":  -3,
+        "name":  "保護者斗篷",
         "type":  "cloak",
+        "gfx":  30,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21985,
+        "ac":  -2,
+        "name":  "黑暗妖精斗篷",
+        "type":  "cloak",
+        "gfx":  1053,
+        "safenchant":  6,
+        "jobs":  [
+                     "黑妖"
+                 ]
     },
     {
-        "id":  21874,
-        "name":  "藍海賊斗篷",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
         "effects":  [
                         "魅力 +1",
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21874,
+        "ac":  -2,
+        "name":  "藍海賊斗篷",
+        "type":  "cloak",
+        "gfx":  1767,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
-        "id":  20051,
-        "name":  "君主的威嚴",
-        "ac":  -2,
-        "jobs":  [
-                     "王族"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
         "effects":  [
                         "力量 +1",
                         "敏捷 +1",
@@ -1757,25 +1845,41 @@
                         "體質 +1",
                         "魅力 +1",
                         "回血 +3"
-                    ]
+                    ],
+        "id":  20051,
+        "ac":  -2,
+        "name":  "君主的威嚴",
+        "type":  "cloak",
+        "gfx":  941,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族"
+                 ]
     },
     {
-        "id":  20055,
-        "name":  "瑪那斗篷",
-        "ac":  -2,
-        "jobs":  [
-                     "法師"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
         "effects":  [
                         "回魔 +5"
-                    ]
+                    ],
+        "id":  20055,
+        "ac":  -2,
+        "name":  "瑪那斗篷",
+        "type":  "cloak",
+        "gfx":  1007,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20077,
+        "ac":  -1,
         "name":  "隱身斗篷",
-        "ac":  -1,
+        "type":  "cloak",
+        "gfx":  272,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1784,17 +1888,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "魔防 +10"
+                    ],
         "id":  20422,
-        "name":  "抗魔法斗篷(刻印)",
         "ac":  -1,
+        "name":  "抗魔法斗篷(刻印)",
+        "type":  "cloak",
+        "gfx":  265,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1803,36 +1908,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-                        "魔防 +10"
-                    ]
+                 ]
     },
     {
-        "id":  20073,
-        "name":  "精靈斗篷",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "cloak",
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  20056,
-        "name":  "抗魔法斗篷",
+                    ],
+        "id":  20073,
         "ac":  -1,
+        "name":  "精靈斗篷",
+        "type":  "cloak",
+        "gfx":  28,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1841,52 +1928,75 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-                        "魔防 +10"
-                    ]
+                 ]
     },
     {
-        "id":  20058,
-        "name":  "武官斗篷",
-        "ac":  0,
+        "effects":  [
+                        "魔防 +10"
+                    ],
+        "id":  20056,
+        "ac":  -1,
+        "name":  "抗魔法斗篷",
+        "type":  "cloak",
+        "gfx":  265,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
+                     "法師",
                      "妖精",
                      "黑妖",
-                     "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "cloak",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +20",
                         "回血 +3"
-                    ]
-    },
-    {
-        "id":  20067,
-        "name":  "神官斗篷",
+                    ],
+        "id":  20058,
         "ac":  0,
+        "name":  "武官斗篷",
+        "type":  "cloak",
+        "gfx":  1897,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
-                     "法師",
+                     "騎士",
                      "妖精",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "cloak",
+                     "黑妖",
+                     "龍騎"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +10",
                         "回魔 +3"
-                    ]
+                    ],
+        "id":  20067,
+        "ac":  0,
+        "name":  "神官斗篷",
+        "type":  "cloak",
+        "gfx":  1904,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20072,
+        "ac":  0,
         "name":  "歐西斯斗篷",
-        "ac":  0,
+        "type":  "cloak",
+        "gfx":  29,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1895,17 +2005,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20052,
-        "name":  "侏儒斗篷",
         "ac":  0,
+        "name":  "侏儒斗篷",
+        "type":  "cloak",
+        "gfx":  27,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1914,37 +2025,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "cloak",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21995,
-        "name":  "鬥劍士耳環",
-        "ac":  0,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "earring",
         "effects":  [
                         "命中 +1",
                         "額外攻擊 +3"
-                    ]
-    },
-    {
-        "id":  21994,
-        "name":  "射擊手耳環",
+                    ],
+        "id":  21995,
         "ac":  0,
+        "name":  "鬥劍士耳環",
+        "type":  "earring",
+        "gfx":  2980,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1953,18 +2046,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "earring",
+                 ]
+    },
+    {
         "effects":  [
                         "遠程命中 +1",
                         "遠程攻擊 +3"
-                    ]
-    },
-    {
-        "id":  21996,
-        "name":  "大法師耳環",
+                    ],
+        "id":  21994,
         "ac":  0,
+        "name":  "射擊手耳環",
+        "type":  "earring",
+        "gfx":  2979,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -1973,54 +2067,57 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "earring",
-        "effects":  [
-                        "魔攻 +2"
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "魔攻 +2"
+                    ],
+        "id":  21996,
+        "ac":  0,
+        "name":  "大法師耳環",
+        "type":  "earring",
+        "gfx":  2983,
+        "safenchant":  -1,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
         "id":  21923,
-        "name":  "水晶手套",
         "ac":  -3,
+        "name":  "水晶手套",
+        "type":  "glove",
+        "gfx":  707,
+        "safenchant":  4,
         "jobs":  [
                      "騎士",
                      "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21918,
-        "name":  "蜥蜴王手套",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
         "effects":  [
                         "敏捷 +1",
                         "魅力 +-2",
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
-        "id":  21925,
-        "name":  "地靈手套",
+                    ],
+        "id":  21918,
         "ac":  -2,
+        "name":  "蜥蜴王手套",
+        "type":  "glove",
+        "gfx":  1877,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2029,19 +2126,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1",
                         "回魔 +1",
                         "地屬性 +4"
-                    ]
-    },
-    {
-        "id":  21928,
-        "name":  "火靈手套",
+                    ],
+        "id":  21925,
         "ac":  -2,
+        "name":  "地靈手套",
+        "type":  "glove",
+        "gfx":  1632,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2050,19 +2148,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1",
                         "回魔 +1",
                         "火屬性 +4"
-                    ]
-    },
-    {
-        "id":  21931,
-        "name":  "風靈手套",
+                    ],
+        "id":  21928,
         "ac":  -2,
+        "name":  "火靈手套",
+        "type":  "glove",
+        "gfx":  1633,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2071,19 +2170,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1",
                         "回魔 +1",
                         "風屬性 +4"
-                    ]
-    },
-    {
-        "id":  21921,
-        "name":  "水靈手套",
+                    ],
+        "id":  21931,
         "ac":  -2,
+        "name":  "風靈手套",
+        "type":  "glove",
+        "gfx":  1634,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2092,18 +2192,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1",
                         "回魔 +1"
-                    ]
-    },
-    {
-        "id":  20173,
-        "name":  "象牙塔皮手套",
+                    ],
+        "id":  21921,
         "ac":  -2,
+        "name":  "水靈手套",
+        "type":  "glove",
+        "gfx":  1631,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2112,69 +2213,93 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21927,
-        "name":  "黑暗手套",
-        "ac":  -1,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  4,
+        "effects":  [
+
+                    ],
+        "id":  20173,
+        "ac":  -2,
+        "name":  "象牙塔皮手套",
         "type":  "glove",
+        "gfx":  710,
+        "safenchant":  -1,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21927,
+        "ac":  -1,
+        "name":  "黑暗手套",
+        "type":  "glove",
+        "gfx":  1076,
+        "safenchant":  4,
+        "jobs":  [
+                     "黑妖"
+                 ]
     },
     {
+        "effects":  [
+                        "HP +10"
+                    ],
         "id":  20168,
-        "name":  "武官手套",
         "ac":  -1,
+        "name":  "武官手套",
+        "type":  "glove",
+        "gfx":  1898,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "glove",
-        "effects":  [
-                        "HP +10"
-                    ]
+                 ]
     },
     {
-        "id":  21922,
-        "name":  "雪人手套",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
         "effects":  [
                         "HP +5",
                         "寒冰耐性 +8"
-                    ]
+                    ],
+        "id":  21922,
+        "ac":  -1,
+        "name":  "雪人手套",
+        "type":  "glove",
+        "gfx":  711,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20425,
+        "ac":  -1,
         "name":  "鋼鐵手套(刻印)",
-        "ac":  -1,
+        "type":  "glove",
+        "gfx":  506,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2183,17 +2308,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20163,
-        "name":  "鋼鐵手套",
         "ac":  -1,
+        "name":  "鋼鐵手套",
+        "type":  "glove",
+        "gfx":  506,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2202,55 +2328,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21930,
-        "name":  "藍海賊手套",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
-        "id":  20176,
-        "name":  "神官手套",
-        "ac":  0,
-        "jobs":  [
-                     "王族",
-                     "法師",
-                     "妖精",
-                     "幻術"
-                 ],
-        "safenchant":  6,
+                    ],
+        "id":  21930,
+        "ac":  -1,
+        "name":  "藍海賊手套",
         "type":  "glove",
-        "effects":  [
-                        "HP +5",
-                        "回魔 +1"
-                    ]
-    },
-    {
-        "id":  20187,
-        "name":  "力量手套",
-        "ac":  0,
+        "gfx":  1765,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2259,37 +2350,39 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
+                 ]
+    },
+    {
+        "effects":  [
+                        "HP +5",
+                        "回魔 +1"
+                    ],
+        "id":  20176,
+        "ac":  0,
+        "name":  "神官手套",
         "type":  "glove",
+        "gfx":  1905,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +2",
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
-    },
-    {
-        "id":  20191,
-        "name":  "腕甲",
+                    ],
+        "id":  20187,
         "ac":  0,
-        "jobs":  [
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
+        "name":  "力量手套",
         "type":  "glove",
-        "effects":  [
-                        "遠程命中 +2"
-                    ]
-    },
-    {
-        "id":  20182,
-        "name":  "手套",
-        "ac":  0,
+        "gfx":  328,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2298,31 +2391,71 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20171,
-        "name":  "保護者手套",
+        "effects":  [
+                        "遠程命中 +2"
+                    ],
+        "id":  20191,
         "ac":  0,
-        "jobs":  [
-                     "妖精"
-                 ],
-        "safenchant":  4,
+        "name":  "腕甲",
         "type":  "glove",
+        "gfx":  327,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20182,
+        "ac":  0,
+        "name":  "手套",
+        "type":  "glove",
+        "gfx":  141,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +20",
                         "MP +10"
-                    ]
+                    ],
+        "id":  20171,
+        "ac":  0,
+        "name":  "保護者手套",
+        "type":  "glove",
+        "gfx":  1011,
+        "safenchant":  4,
+        "jobs":  [
+                     "妖精"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20162,
-        "name":  "皮手套",
         "ac":  0,
+        "name":  "皮手套",
+        "type":  "glove",
+        "gfx":  710,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2331,52 +2464,35 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "glove",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  21998,
-        "name":  "水晶臂甲",
         "ac":  -3,
+        "name":  "水晶臂甲",
+        "type":  "guarder",
+        "gfx":  3041,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
                      "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "guarder",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21999,
-        "name":  "古代神射臂甲",
-        "ac":  0,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "guarder",
         "effects":  [
                         "遠程命中 +1",
                         "遠程攻擊 +2"
-                    ]
-    },
-    {
-        "id":  22000,
-        "name":  "古代鬥士臂甲",
+                    ],
+        "id":  21999,
         "ac":  0,
+        "name":  "古代神射臂甲",
+        "type":  "guarder",
+        "gfx":  3230,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2385,18 +2501,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "guarder",
+                 ]
+    },
+    {
         "effects":  [
                         "命中 +1",
                         "額外攻擊 +2"
-                    ]
-    },
-    {
-        "id":  21103,
-        "name":  "龍鱗臂甲",
+                    ],
+        "id":  22000,
         "ac":  0,
+        "name":  "古代鬥士臂甲",
+        "type":  "guarder",
+        "gfx":  3231,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2405,26 +2522,33 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  0,
-        "type":  "guarder",
+                 ]
+    },
+    {
         "effects":  [
                         "魔攻 +1",
                         "命中 +1",
                         "額外攻擊 +2",
                         "遠程命中 +1",
                         "遠程攻擊 +1"
-                    ]
+                    ],
+        "id":  21103,
+        "ac":  0,
+        "name":  "龍鱗臂甲",
+        "type":  "guarder",
+        "gfx":  3024,
+        "safenchant":  0,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
-        "id":  20019,
-        "name":  "王冠",
-        "ac":  -10,
-        "jobs":  [
-                     "王族"
-                 ],
-        "safenchant":  -1,
-        "type":  "helm",
         "effects":  [
                         "力量 +3",
                         "敏捷 +3",
@@ -2439,12 +2563,27 @@
                         "遠程攻擊 +10",
                         "PVP傷害 +30",
                         "PVP減免 +30"
-                    ]
+                    ],
+        "id":  20019,
+        "ac":  -10,
+        "name":  "王冠",
+        "type":  "helm",
+        "gfx":  184,
+        "safenchant":  -1,
+        "jobs":  [
+                     "王族"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20028,
+        "ac":  -3,
         "name":  "象牙塔皮頭盔",
-        "ac":  -3,
+        "type":  "helm",
+        "gfx":  445,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2453,62 +2592,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20045,
+        "ac":  -3,
         "name":  "骷髏頭盔",
-        "ac":  -3,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
+        "type":  "helm",
+        "gfx":  453,
         "safenchant":  -1,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20003,
-        "name":  "鋼鐵頭盔",
-        "ac":  -3,
-        "jobs":  [
-                     "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20006,
-        "name":  "騎士面甲",
-        "ac":  -3,
-        "jobs":  [
-                     "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  21867,
-        "name":  "藍海賊頭巾",
-        "ac":  -2,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2517,70 +2612,102 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20003,
+        "ac":  -3,
+        "name":  "鋼鐵頭盔",
         "type":  "helm",
+        "gfx":  507,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20006,
+        "ac":  -3,
+        "name":  "騎士面甲",
+        "type":  "helm",
+        "gfx":  166,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21867,
+        "ac":  -2,
+        "name":  "藍海賊頭巾",
+        "type":  "helm",
+        "gfx":  1764,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+                        "HP +50",
+                        "MP +5",
+                        "回血 +1"
+                    ],
         "id":  21860,
-        "name":  "風之頭盔",
         "ac":  -2,
+        "name":  "風之頭盔",
+        "type":  "helm",
+        "gfx":  903,
+        "safenchant":  4,
         "jobs":  [
                      "法師"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-                        "HP +50",
-                        "MP +5",
-                        "回血 +1"
-                    ]
+                 ]
     },
     {
+        "effects":  [
+                        "MP +10"
+                    ],
         "id":  20020,
-        "name":  "武官頭盔",
         "ac":  -2,
+        "name":  "武官頭盔",
+        "type":  "helm",
+        "gfx":  1896,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "helm",
-        "effects":  [
-                        "MP +10"
-                    ]
+                 ]
     },
     {
-        "id":  20038,
-        "name":  "銀釘皮帽",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  20421,
-        "name":  "抗魔法頭盔(刻印)",
+                    ],
+        "id":  20038,
         "ac":  -2,
+        "name":  "銀釘皮帽",
+        "type":  "helm",
+        "gfx":  445,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2589,62 +2716,52 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-                        "魔防 +4"
-                    ]
+                 ]
     },
     {
-        "id":  20027,
-        "name":  "紅騎士頭巾",
+        "effects":  [
+                        "魔防 +4"
+                    ],
+        "id":  20421,
         "ac":  -2,
+        "name":  "抗魔法頭盔(刻印)",
+        "type":  "helm",
+        "gfx":  1204,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20027,
+        "ac":  -2,
+        "name":  "紅騎士頭巾",
+        "type":  "helm",
+        "gfx":  916,
+        "safenchant":  6,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  6,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20011,
-        "name":  "抗魔法頭盔",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
         "effects":  [
                         "魔防 +4"
-                    ]
-    },
-    {
-        "id":  20012,
-        "name":  "法師之帽",
+                    ],
+        "id":  20011,
         "ac":  -2,
-        "jobs":  [
-                     "法師"
-                 ],
-        "safenchant":  4,
+        "name":  "抗魔法頭盔",
         "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20007,
-        "name":  "侏儒鐵盔",
-        "ac":  -2,
+        "gfx":  1204,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2653,238 +2770,287 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20033,
-        "name":  "艾爾穆的祝福",
+        "effects":  [
+
+                    ],
+        "id":  20012,
         "ac":  -2,
-        "jobs":  [
-                     "妖精"
-                 ],
-        "safenchant":  6,
+        "name":  "法師之帽",
         "type":  "helm",
+        "gfx":  526,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20007,
+        "ac":  -2,
+        "name":  "侏儒鐵盔",
+        "type":  "helm",
+        "gfx":  52,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1",
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  20033,
+        "ac":  -2,
+        "name":  "艾爾穆的祝福",
+        "type":  "helm",
+        "gfx":  267,
+        "safenchant":  6,
+        "jobs":  [
+                     "妖精"
+                 ]
     },
     {
-        "id":  21863,
-        "name":  "黑暗頭飾",
-        "ac":  -1,
-        "jobs":  [
-                     "黑妖"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1",
                         "回魔 +3"
-                    ]
+                    ],
+        "id":  21863,
+        "ac":  -1,
+        "name":  "黑暗頭飾",
+        "type":  "helm",
+        "gfx":  1071,
+        "safenchant":  4,
+        "jobs":  [
+                     "黑妖"
+                 ]
     },
     {
-        "id":  21851,
-        "name":  "小型風之頭盔",
-        "ac":  -1,
-        "jobs":  [
-                     "騎士",
-                     "法師",
-                     "妖精"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
         "effects":  [
                         "HP +50",
                         "MP +5",
                         "回血 +1"
-                    ]
+                    ],
+        "id":  21851,
+        "ac":  -1,
+        "name":  "小型風之頭盔",
+        "type":  "helm",
+        "gfx":  895,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士",
+                     "法師",
+                     "妖精"
+                 ]
     },
     {
-        "id":  20030,
-        "name":  "神官頭飾",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "法師",
-                     "妖精",
-                     "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "helm",
         "effects":  [
                         "HP +10",
                         "回魔 +1"
-                    ]
-    },
-    {
-        "id":  20002,
-        "name":  "皮頭盔",
+                    ],
+        "id":  20030,
         "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
+        "name":  "神官頭飾",
         "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20043,
-        "name":  "鋼盔",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20039,
-        "name":  "精靈體質頭盔",
-        "ac":  -1,
-        "jobs":  [
-                     "妖精"
-                 ],
+        "gfx":  1903,
         "safenchant":  6,
+        "jobs":  [
+                     "王族",
+                     "法師",
+                     "妖精",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20002,
+        "ac":  -1,
+        "name":  "皮頭盔",
         "type":  "helm",
+        "gfx":  456,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20043,
+        "ac":  -1,
+        "name":  "鋼盔",
+        "type":  "helm",
+        "gfx":  55,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "體質 +1"
-                    ]
-    },
-    {
-        "id":  20035,
-        "name":  "精靈皮盔",
+                    ],
+        "id":  20039,
         "ac":  -1,
-        "jobs":  [
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
+        "name":  "精靈體質頭盔",
+        "type":  "helm",
+        "gfx":  908,
         "safenchant":  6,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20034,
-        "name":  "歐西斯頭盔",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
-    },
-    {
-        "id":  20021,
-        "name":  "精靈敏捷頭盔",
-        "ac":  -1,
         "jobs":  [
                      "妖精"
-                 ],
-        "safenchant":  6,
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20035,
+        "ac":  -1,
+        "name":  "精靈皮盔",
         "type":  "helm",
+        "gfx":  53,
+        "safenchant":  6,
+        "jobs":  [
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20034,
+        "ac":  -1,
+        "name":  "歐西斯頭盔",
+        "type":  "helm",
+        "gfx":  54,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1"
-                    ]
+                    ],
+        "id":  20021,
+        "ac":  -1,
+        "name":  "精靈敏捷頭盔",
+        "type":  "helm",
+        "gfx":  913,
+        "safenchant":  6,
+        "jobs":  [
+                     "妖精"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20015,
+        "ac":  -1,
         "name":  "力量魔法頭盔",
-        "ac":  -1,
+        "type":  "helm",
+        "gfx":  170,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20014,
+        "ac":  -1,
         "name":  "治癒魔法頭盔",
-        "ac":  -1,
+        "type":  "helm",
+        "gfx":  167,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20013,
+        "ac":  -1,
         "name":  "敏捷魔法頭盔",
-        "ac":  -1,
+        "type":  "helm",
+        "gfx":  168,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20005,
-        "name":  "騎士頭巾",
         "ac":  -1,
+        "name":  "騎士頭巾",
+        "type":  "helm",
+        "gfx":  915,
+        "safenchant":  -1,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  -1,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20001,
-        "name":  "皮帽子",
         "ac":  0,
+        "name":  "皮帽子",
+        "type":  "helm",
+        "gfx":  451,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2893,40 +3059,22 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21857,
-        "name":  "曼波帽子",
-        "ac":  1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "helm",
         "effects":  [
                         "魅力 +1",
                         "HP +50",
                         "MP +5",
                         "回血 +1",
                         "寒冰耐性 +8"
-                    ]
-    },
-    {
-        "id":  32001,
-        "name":  "鋼鐵脛甲",
-        "ac":  -4,
+                    ],
+        "id":  21857,
+        "ac":  1,
+        "name":  "曼波帽子",
+        "type":  "helm",
+        "gfx":  1628,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2935,17 +3083,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  32002,
-        "name":  "力量脛甲",
+                    ],
+        "id":  32001,
         "ac":  -4,
+        "name":  "鋼鐵脛甲",
+        "type":  "pants",
+        "gfx":  6770,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2954,18 +3103,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  32003,
-        "name":  "敏捷脛甲",
+                    ],
+        "id":  32002,
         "ac":  -4,
+        "name":  "力量脛甲",
+        "type":  "pants",
+        "gfx":  6977,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2974,18 +3124,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  32004,
-        "name":  "智力脛甲",
+                    ],
+        "id":  32003,
         "ac":  -4,
+        "name":  "敏捷脛甲",
+        "type":  "pants",
+        "gfx":  6975,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -2994,18 +3145,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
                         "智力 +1",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  32005,
-        "name":  "精神脛甲",
+                    ],
+        "id":  32004,
         "ac":  -4,
+        "name":  "智力脛甲",
+        "type":  "pants",
+        "gfx":  6981,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3014,18 +3166,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
                         "精神 +1",
                         "魔防 +5"
-                    ]
-    },
-    {
-        "id":  32006,
-        "name":  "抗魔法脛甲",
+                    ],
+        "id":  32005,
         "ac":  -4,
+        "name":  "精神脛甲",
+        "type":  "pants",
+        "gfx":  6979,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3034,17 +3187,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "pants",
+                 ]
+    },
+    {
         "effects":  [
                         "魔防 +2"
-                    ]
-    },
-    {
-        "id":  20285,
-        "name":  "水靈戒指",
-        "ac":  -1,
+                    ],
+        "id":  32006,
+        "ac":  -4,
+        "name":  "抗魔法脛甲",
+        "type":  "pants",
+        "gfx":  6778,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3053,17 +3207,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "水屬性 +30"
-                    ]
-    },
-    {
-        "id":  21965,
-        "name":  "風靈戒指",
+                    ],
+        "id":  20285,
         "ac":  -1,
+        "name":  "水靈戒指",
+        "type":  "ring",
+        "gfx":  629,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3072,17 +3227,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "風屬性 +30"
-                    ]
-    },
-    {
-        "id":  20280,
-        "name":  "滅魔戒指",
+                    ],
+        "id":  21965,
         "ac":  -1,
+        "name":  "風靈戒指",
+        "type":  "ring",
+        "gfx":  630,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3091,17 +3247,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "魔防 +10"
-                    ]
-    },
-    {
-        "id":  21967,
-        "name":  "火靈戒指",
+                    ],
+        "id":  20280,
         "ac":  -1,
+        "name":  "滅魔戒指",
+        "type":  "ring",
+        "gfx":  626,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3110,17 +3267,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "火屬性 +30"
-                    ]
-    },
-    {
-        "id":  21964,
-        "name":  "地靈戒指",
+                    ],
+        "id":  21967,
         "ac":  -1,
+        "name":  "火靈戒指",
+        "type":  "ring",
+        "gfx":  628,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3129,17 +3287,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "地屬性 +30"
-                    ]
-    },
-    {
-        "id":  20282,
-        "name":  "象牙塔戒指",
+                    ],
+        "id":  21964,
         "ac":  -1,
+        "name":  "地靈戒指",
+        "type":  "ring",
+        "gfx":  627,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3148,17 +3307,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  21963,
-        "name":  "深淵戒指",
-        "ac":  0,
+                    ],
+        "id":  20282,
+        "ac":  -1,
+        "name":  "象牙塔戒指",
+        "type":  "ring",
+        "gfx":  1029,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3167,18 +3327,19 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  0,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
                         "回魔 +1",
                         "睡眠耐性 +8"
-                    ]
-    },
-    {
-        "id":  20281,
-        "name":  "變形控制戒指",
+                    ],
+        "id":  21963,
         "ac":  0,
+        "name":  "深淵戒指",
+        "type":  "ring",
+        "gfx":  1637,
+        "safenchant":  0,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3187,17 +3348,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
+                 ]
+    },
+    {
         "effects":  [
 
-                    ]
-    },
-    {
-        "id":  20303,
-        "name":  "抗魔戒指",
+                    ],
+        "id":  20281,
         "ac":  0,
+        "name":  "變形控制戒指",
+        "type":  "ring",
+        "gfx":  1195,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3206,69 +3368,93 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "ring",
-        "effects":  [
-                        "魔防 +5"
-                    ]
+                 ]
     },
     {
-        "id":  20233,
-        "name":  "神官魔法書",
-        "ac":  -3,
+        "effects":  [
+                        "魔防 +5"
+                    ],
+        "id":  20303,
+        "ac":  0,
+        "name":  "抗魔戒指",
+        "type":  "ring",
+        "gfx":  625,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
+                     "騎士",
                      "法師",
                      "妖精",
+                     "黑妖",
+                     "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "shield",
+                 ]
+    },
+    {
         "effects":  [
                         "MP +50",
                         "回魔 +3"
-                    ]
-    },
-    {
-        "id":  21952,
-        "name":  "信念之盾",
+                    ],
+        "id":  20233,
         "ac":  -3,
-        "jobs":  [
-                     "王族"
-                 ],
-        "safenchant":  6,
+        "name":  "神官魔法書",
         "type":  "shield",
-        "effects":  [
-                        "魅力 +2"
-                    ]
-    },
-    {
-        "id":  20235,
-        "name":  "伊娃之盾",
-        "ac":  -3,
+        "gfx":  1907,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
-                     "騎士",
                      "法師",
                      "妖精",
-                     "黑妖",
-                     "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
+                 ]
+    },
+    {
+        "effects":  [
+                        "魅力 +2"
+                    ],
+        "id":  21952,
+        "ac":  -3,
+        "name":  "信念之盾",
         "type":  "shield",
+        "gfx":  1874,
+        "safenchant":  6,
+        "jobs":  [
+                     "王族"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +200",
                         "傷害減免 +3",
                         "負重減輕 10%",
                         "PVP減免 +10"
-                    ]
+                    ],
+        "id":  20235,
+        "ac":  -3,
+        "name":  "伊娃之盾",
+        "type":  "shield",
+        "gfx":  1203,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20232,
+        "ac":  -3,
         "name":  "象牙塔皮盾牌",
-        "ac":  -3,
+        "type":  "shield",
+        "gfx":  450,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3277,30 +3463,32 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20231,
-        "name":  "塔盾",
         "ac":  -3,
+        "name":  "塔盾",
+        "type":  "shield",
+        "gfx":  177,
+        "safenchant":  4,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20221,
-        "name":  "骷髏盾牌",
         "ac":  -3,
+        "name":  "骷髏盾牌",
+        "type":  "shield",
+        "gfx":  457,
+        "safenchant":  -1,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3309,99 +3497,105 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  -1,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20220,
-        "name":  "鋼鐵盾牌",
         "ac":  -3,
+        "name":  "鋼鐵盾牌",
+        "type":  "shield",
+        "gfx":  508,
+        "safenchant":  4,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20228,
-        "name":  "武官之盾",
-        "ac":  -2,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "妖精",
-                     "黑妖",
-                     "龍騎"
-                 ],
-        "safenchant":  6,
-        "type":  "shield",
         "effects":  [
                         "HP +10",
                         "回血 +4"
-                    ]
-    },
-    {
-        "id":  20225,
-        "name":  "瑪那水晶球",
+                    ],
+        "id":  20228,
         "ac":  -2,
-        "jobs":  [
-                     "法師"
-                 ],
-        "safenchant":  4,
+        "name":  "武官之盾",
         "type":  "shield",
-        "effects":  [
-                        "智力 +1",
-                        "MP +100"
-                    ]
-    },
-    {
-        "id":  21948,
-        "name":  "反射之盾",
-        "ac":  -2,
+        "gfx":  1900,
+        "safenchant":  6,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  4,
+                 ]
+    },
+    {
+        "effects":  [
+                        "智力 +1",
+                        "MP +100"
+                    ],
+        "id":  20225,
+        "ac":  -2,
+        "name":  "瑪那水晶球",
         "type":  "shield",
+        "gfx":  1017,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師"
+                 ]
+    },
+    {
         "effects":  [
                         "HP +100",
                         "MP +5",
                         "回血 +1",
                         "石化耐性 +20"
-                    ]
-    },
-    {
-        "id":  20242,
-        "name":  "大盾牌",
+                    ],
+        "id":  21948,
         "ac":  -2,
+        "name":  "反射之盾",
+        "type":  "shield",
+        "gfx":  137,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20241,
-        "name":  "銀釘皮盾",
+        "effects":  [
+
+                    ],
+        "id":  20242,
         "ac":  -2,
+        "name":  "大盾牌",
+        "type":  "shield",
+        "gfx":  61,
+        "safenchant":  4,
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "妖精",
+                     "黑妖",
+                     "龍騎"
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20241,
+        "ac":  -2,
+        "name":  "銀釘皮盾",
+        "type":  "shield",
+        "gfx":  450,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3410,30 +3604,32 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20238,
-        "name":  "銀騎士之盾",
-        "ac":  -2,
-        "jobs":  [
-                     "騎士"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
         "effects":  [
                         "魔防 +4"
-                    ]
+                    ],
+        "id":  20238,
+        "ac":  -2,
+        "name":  "銀騎士之盾",
+        "type":  "shield",
+        "gfx":  332,
+        "safenchant":  4,
+        "jobs":  [
+                     "騎士"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20236,
-        "name":  "精靈盾牌",
         "ac":  -2,
+        "name":  "精靈盾牌",
+        "type":  "shield",
+        "gfx":  1202,
+        "safenchant":  6,
         "jobs":  [
                      "騎士",
                      "法師",
@@ -3441,60 +3637,64 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  6,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20230,
-        "name":  "紅騎士盾牌",
         "ac":  -2,
+        "name":  "紅騎士盾牌",
+        "type":  "shield",
+        "gfx":  954,
+        "safenchant":  6,
         "jobs":  [
                      "騎士"
-                 ],
-        "safenchant":  6,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  20226,
-        "name":  "魔法能量之書",
-        "ac":  -2,
-        "jobs":  [
-                     "法師"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
         "effects":  [
                         "智力 +1"
-                    ]
+                    ],
+        "id":  20226,
+        "ac":  -2,
+        "name":  "魔法能量之書",
+        "type":  "shield",
+        "gfx":  906,
+        "safenchant":  4,
+        "jobs":  [
+                     "法師"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20223,
-        "name":  "侏儒圓盾",
         "ac":  -2,
+        "name":  "侏儒圓盾",
+        "type":  "shield",
+        "gfx":  95,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
                      "妖精",
                      "黑妖",
                      "龍騎"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20219,
+        "ac":  -1,
         "name":  "皮盾牌",
-        "ac":  -1,
+        "type":  "shield",
+        "gfx":  449,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3503,17 +3703,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20239,
+        "ac":  -1,
         "name":  "小盾牌",
-        "ac":  -1,
+        "type":  "shield",
+        "gfx":  97,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3522,17 +3723,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20237,
+        "ac":  -1,
         "name":  "阿克海盾牌",
-        "ac":  -1,
+        "type":  "shield",
+        "gfx":  114,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3541,17 +3743,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20222,
-        "name":  "木盾",
         "ac":  -1,
+        "name":  "木盾",
+        "type":  "shield",
+        "gfx":  97,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3560,36 +3763,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "shield",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
-        "id":  21990,
-        "name":  "魅力內衣",
-        "ac":  -1,
-        "jobs":  [
-                     "王族",
-                     "騎士",
-                     "法師",
-                     "妖精",
-                     "黑妖",
-                     "龍騎",
-                     "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
         "effects":  [
                         "魅力 +1"
-                    ]
-    },
-    {
-        "id":  21992,
-        "name":  "體質內衣",
+                    ],
+        "id":  21990,
         "ac":  -1,
+        "name":  "魅力內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3598,17 +3783,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
+                 ]
+    },
+    {
         "effects":  [
                         "體質 +1"
-                    ]
-    },
-    {
-        "id":  21991,
-        "name":  "智力內衣",
+                    ],
+        "id":  21992,
         "ac":  -1,
+        "name":  "體質內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3617,17 +3803,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
+                 ]
+    },
+    {
         "effects":  [
                         "智力 +1"
-                    ]
-    },
-    {
-        "id":  21993,
-        "name":  "精神內衣",
+                    ],
+        "id":  21991,
         "ac":  -1,
+        "name":  "智力內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3636,17 +3823,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
+                 ]
+    },
+    {
         "effects":  [
                         "精神 +1"
-                    ]
-    },
-    {
-        "id":  21988,
-        "name":  "力量內衣",
+                    ],
+        "id":  21993,
         "ac":  -1,
+        "name":  "精神內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3655,17 +3843,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
+                 ]
+    },
+    {
         "effects":  [
                         "力量 +1"
-                    ]
-    },
-    {
-        "id":  21989,
-        "name":  "敏捷內衣",
+                    ],
+        "id":  21988,
         "ac":  -1,
+        "name":  "力量內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3674,17 +3863,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
+                 ]
+    },
+    {
         "effects":  [
                         "敏捷 +1"
-                    ]
-    },
-    {
-        "id":  20082,
-        "name":  "象牙塔T恤",
+                    ],
+        "id":  21989,
         "ac":  -1,
+        "name":  "敏捷內衣",
+        "type":  "T",
+        "gfx":  2663,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3693,17 +3883,38 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
+                 ]
+    },
+    {
+        "effects":  [
+
+                    ],
+        "id":  20082,
+        "ac":  -1,
+        "name":  "象牙塔T恤",
+        "type":  "T",
+        "gfx":  110,
         "safenchant":  -1,
-        "type":  "T",
-        "effects":  [
-
-                    ]
+        "jobs":  [
+                     "王族",
+                     "騎士",
+                     "法師",
+                     "妖精",
+                     "黑妖",
+                     "龍騎",
+                     "幻術"
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20423,
+        "ac":  0,
         "name":  "T恤(刻印)",
-        "ac":  0,
+        "type":  "T",
+        "gfx":  110,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3712,17 +3923,18 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20085,
-        "name":  "T恤",
         "ac":  0,
+        "name":  "T恤",
+        "type":  "T",
+        "gfx":  110,
+        "safenchant":  4,
         "jobs":  [
                      "王族",
                      "騎士",
@@ -3731,24 +3943,20 @@
                      "黑妖",
                      "龍騎",
                      "幻術"
-                 ],
-        "safenchant":  4,
-        "type":  "T",
-        "effects":  [
-
-                    ]
+                 ]
     },
     {
+        "effects":  [
+
+                    ],
         "id":  20084,
-        "name":  "精靈T恤",
         "ac":  0,
+        "name":  "精靈T恤",
+        "type":  "T",
+        "gfx":  956,
+        "safenchant":  6,
         "jobs":  [
                      "妖精"
-                 ],
-        "safenchant":  6,
-        "type":  "T",
-        "effects":  [
-
-                    ]
+                 ]
     }
 ]
