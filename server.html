@@ -497,26 +497,24 @@
       }
     }
   
-/* weapon/armor pager */
-.wa-toolbar{position:sticky;top:0;z-index:5;background:rgba(12,13,20,.96);padding:12px;border:1px solid rgba(0,229,255,.35);border-radius:14px;margin:0 auto 14px;max-width:1100px}
+/* weapon/armor type tiles */
+.wa-toolbar{padding:12px;border:1px solid rgba(0,229,255,.35);border-radius:14px;margin:0 auto 14px;max-width:1100px;background:rgba(12,13,20,.6)}
 .wa-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
 .wa-row input,.wa-row select{padding:10px 12px;border-radius:10px;border:1px solid rgba(0,229,255,.5);background:#151827;color:#fff;font-size:16px}
 .wa-row input{flex:1 1 220px;max-width:420px}
-.wa-chips{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:thin}
-.wa-chip{flex:0 0 auto;padding:7px 12px;border-radius:999px;border:1px solid rgba(0,229,255,.45);color:#dffaff;background:rgba(0,229,255,.08);cursor:pointer;font-size:14px}
-.wa-chip.active{background:#00e5ff;color:#071018;font-weight:bold}
-.wa-meta{text-align:center;color:#aaa;margin:8px 0;font-size:14px}
-.wa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1100px;margin:0 auto}
+.wa-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:12px}
+.wa-tile{padding:12px 6px;border-radius:12px;border:1px solid rgba(0,229,255,.45);color:#dffaff;background:rgba(0,229,255,.08);cursor:pointer;font-size:15px;text-align:center;line-height:1.4}
+.wa-tile small{display:block;color:#9ad;font-size:12px}
+.wa-tile.active{background:#00e5ff;color:#071018;font-weight:bold}
+.wa-tile.active small{color:#245}
+.wa-meta{text-align:center;color:#aaa;margin:10px 0 0;font-size:14px}
+.wa-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:1100px;margin:0 auto}
 .wa-card{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;background:rgba(20,22,35,.85);min-width:0}
 .wa-name{color:var(--accent-cyan);font-weight:bold;display:flex;align-items:center;gap:8px;word-break:break-word}
 .wa-name img{width:40px;height:40px;object-fit:contain;flex:0 0 40px}
 .wa-sub{color:#ddd;font-size:14px;margin-top:6px;line-height:1.5;word-break:break-word}
 .wa-eff{color:#00e5ff;font-weight:bold}
-.wa-pager{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:16px auto;max-width:1100px}
-.wa-pager button{padding:8px 12px;border-radius:9px;border:1px solid rgba(0,229,255,.5);background:rgba(0,229,255,.08);color:#fff;cursor:pointer}
-.wa-pager button.active{background:#00e5ff;color:#071018;font-weight:bold}
-.wa-pager button:disabled{opacity:.35;cursor:default}
-@media(max-width:700px){.wa-grid{grid-template-columns:1fr}.wa-toolbar{top:0;padding:10px}.wa-row input{max-width:none}}
+@media(max-width:700px){.wa-list{grid-template-columns:1fr}.wa-tiles{grid-template-columns:repeat(3,1fr)}.wa-row input{max-width:none}}
 </style>
 
   <script>
@@ -2585,56 +2583,49 @@
   }
 </script>
 
-<!-- JS: 武器防具分頁篩選 -->
+<!-- JS: 武器防具類型方塊 -->
 <script>
 (function(){
- const PER=24, allowedJobs=["王族","妖精","騎士","法師","黑妖"];
- const weaponTypeNames={"sword":"長劍","dagger":"匕首","tohandsword":"雙手劍","bow":"弓","spear":"矛","blunt":"鈍器","staff":"魔杖","edoryu":"雙刀","claw":"爪","kiringku":"奇古獸","singlespear":"單手矛","tohandblunt":"雙手鈍器","singlebow":"單手弓","tohandstaff":"雙手法杖","chainsword":"鎖鏈劍"};
+ const allowedJobs=["王族","妖精","騎士","法師","黑妖"];
+ const weaponTypeNames={"sword":"長劍","dagger":"匕首","tohandsword":"雙手劍","bow":"弓","spear":"矛","blunt":"鈍器","staff":"魔杖","edoryu":"雙刀","claw":"爪","kiringku":"奇古獸","singlespear":"單手矛","tohandblunt":"雙手鈍器","singlebow":"單手弓","tohandstaff":"雙手法杖","chainsword":"鎖鏈劍","gauntlet":"鐵手甲"};
  const armorTypeNames={"helm":"頭盔","armor":"盔甲","shield":"盾牌","T":"T恤","cloak":"斗篷","glove":"手套","boots":"靴子","ring":"戒指","amulet":"項鍊","pants":"脛甲","guarder":"臂甲","earring":"耳環","belt":"腰帶"};
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function setup(kind,items,drops){
   const box=document.getElementById(kind+"-container"); if(!box||!items.length)return;
   const typeNames=kind==="weapon"?weaponTypeNames:armorTypeNames;
+  const label=t=>typeNames[t]||"其他";
   const dropSets=new Map();
   for(const id in drops){const e=drops[id];if(!e||!e.name)continue;const n=String(e.name).trim();if(!dropSets.has(n))dropSets.set(n,new Set());(e.drops||[]).forEach(d=>{if(d&&d.mob)dropSets.get(n).add(String(d.mob).trim())});}
   items.forEach(it=>{const s=dropSets.get(String(it.name||"").trim());it.isCrafted=!(s&&s.size);});
   items.sort((a,b)=>String(a.type||"").localeCompare(String(b.type||""))||((a.isCrafted?1:0)-(b.isCrafted?1:0))||String(a.name||"").localeCompare(String(b.name||""),"zh-Hant"));
-  const types=[...new Set(items.map(x=>String(x.type||"unknown")))];
-  let state={q:"",type:"all",job:"all",page:1};
-  box.innerHTML=`<div class="wa-toolbar"><div class="wa-row"><input type="search" placeholder="搜尋名稱 / 效果" aria-label="搜尋"><select aria-label="職業"><option value="all">全部職業</option>${allowedJobs.map(j=>`<option>${j}</option>`).join("")}</select></div><div class="wa-chips"></div><div class="wa-meta"></div></div><div class="wa-pager wa-top"></div><div class="wa-grid"></div><div class="wa-pager wa-bottom"></div>`;
-  const input=box.querySelector("input"),sel=box.querySelector("select"),chips=box.querySelector(".wa-chips"),meta=box.querySelector(".wa-meta"),grid=box.querySelector(".wa-grid");
+  const counts={}; items.forEach(x=>{const t=String(x.type||"unknown");counts[t]=(counts[t]||0)+1;});
+  const types=Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);
+  let state={q:"",type:types[0],job:"all"};
+  box.innerHTML=`<div class="wa-toolbar"><div class="wa-row"><input type="search" placeholder="搜尋名稱 / 效果" aria-label="搜尋"><select aria-label="職業"><option value="all">全部職業</option>${allowedJobs.map(j=>`<option>${j}</option>`).join("")}</select></div><div class="wa-tiles"></div><div class="wa-meta"></div></div><div class="wa-list"></div>`;
+  const input=box.querySelector("input"),sel=box.querySelector("select"),tiles=box.querySelector(".wa-tiles"),meta=box.querySelector(".wa-meta"),list=box.querySelector(".wa-list");
   function jobsOf(it){const raw=Array.isArray(it.jobs)?it.jobs.filter(j=>allowedJobs.includes(String(j).trim())):[];return raw.length?raw:allowedJobs;}
   function filtered(){const q=state.q.trim().toLowerCase();return items.filter(it=>{
     if(state.type!=="all"&&String(it.type||"unknown")!==state.type)return false;
     if(state.job!=="all"&&!jobsOf(it).includes(state.job))return false;
-    if(q){const hay=(it.name+" "+(typeNames[it.type]||it.type||"")+" "+((it.effects||[]).join(" "))).toLowerCase();if(!hay.includes(q))return false;}
+    if(q){const hay=(it.name+" "+label(it.type)+" "+((it.effects||[]).join(" "))).toLowerCase();if(!hay.includes(q))return false;}
     return true;});}
-  function pager(el,pages){
-    let nums=[];for(let i=1;i<=pages;i++){if(i===1||i===pages||Math.abs(i-state.page)<=2)nums.push(i);else if(nums[nums.length-1]!=="…")nums.push("…");}
-    el.innerHTML=`<button data-p="prev" ${state.page<=1?"disabled":""}>上一頁</button>`+nums.map(n=>n==="…"?`<span>…</span>`:`<button data-p="${n}" class="${n===state.page?"active":""}">${n}</button>`).join("")+`<button data-p="next" ${state.page>=pages?"disabled":""}>下一頁</button>`;
-    el.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.page=b.dataset.p==="prev"?state.page-1:b.dataset.p==="next"?state.page+1:Number(b.dataset.p);render(true);});
-  }
-  function render(scroll){
-    chips.innerHTML=[["all","全部",items.length],...types.map(t=>[t,typeNames[t]||t,items.filter(x=>String(x.type||"unknown")===t).length])].map(([v,label,c])=>`<button class="wa-chip ${state.type===v?"active":""}" data-t="${esc(v)}">${esc(label)} ${c}</button>`).join("");
-    chips.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.type=b.dataset.t;state.page=1;render(false);});
-    const list=filtered(),pages=Math.max(1,Math.ceil(list.length/PER));
-    if(state.page>pages)state.page=pages; if(state.page<1)state.page=1;
-    meta.textContent=`共 ${list.length} 件 · 第 ${state.page} / ${pages} 頁 · 每頁 ${PER} 件`;
-    const pageItems=list.slice((state.page-1)*PER,state.page*PER);
-    grid.innerHTML=pageItems.length?pageItems.map(it=>{
+  function render(){
+    tiles.innerHTML=[["all","全部",items.length],...types.map(t=>[t,label(t),counts[t]])].map(([v,name,c])=>`<button class="wa-tile ${state.type===v?"active":""}" data-t="${esc(v)}">${esc(name)}<small>${c} 件</small></button>`).join("");
+    tiles.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.type=b.dataset.t;render();});
+    const rows=filtered();
+    meta.textContent=(state.type==="all"?"全部":label(state.type))+" · 共 "+rows.length+" 件";
+    list.innerHTML=rows.length?rows.map(it=>{
       const safe=it.safenchant!==undefined?it.safenchant:it.SAFENCHANT;
       const safeText=safe===""||safe==null?"":Number(safe)===-1?` <span style="font-size:12px;color:#ff5252">(不可強化)</span>`:` <span style="font-size:12px;color:#aaa">(安定:${esc(safe)})</span>`;
       const icon=it.gfx?`<img src="aaa/item/${esc(it.gfx)}.png" alt="" loading="lazy" onerror="this.onerror=function(){this.style.display='none'};this.src='aaa/item/${esc(it.gfx)}.gif'">`:"";
       const stat=kind==="weapon"?`傷害 ${esc(it.small)} / ${esc(it.large)}`:`AC ${esc(it.ac)}`;
       const eff=esc((it.effects&&it.effects.length)?it.effects.join(" / "):"-").replace(/特殊:/g,'<span style="color:#ff4081">特殊:</span>');
-      return `<div class="wa-card"><div class="wa-name">${icon}<span>${esc(it.name)}${safeText}</span></div><div class="wa-sub">${esc(typeNames[it.type]||it.type||"")} · ${stat}${it.isCrafted?" · 【製作】":""}<br>${esc(jobsOf(it).join(" / "))}<br><span class="wa-eff">${eff}</span></div></div>`;
+      return `<div class="wa-card"><div class="wa-name">${icon}<span>${esc(it.name)}${safeText}</span></div><div class="wa-sub">${esc(label(it.type))} · ${stat}${it.isCrafted?" · 【製作】":""}<br>${esc(jobsOf(it).join(" / "))}<br><span class="wa-eff">${eff}</span></div></div>`;
     }).join(""):`<div style="text-align:center;color:#aaa;padding:24px">查無符合項目</div>`;
-    pager(box.querySelector(".wa-top"),pages);pager(box.querySelector(".wa-bottom"),pages);
-    if(scroll)box.scrollIntoView({behavior:"smooth",block:"start"});
   }
-  input.oninput=()=>{state.q=input.value;state.page=1;render(false);};
-  sel.onchange=()=>{state.job=sel.value;state.page=1;render(false);};
-  render(false);
+  input.oninput=()=>{state.q=input.value;if(state.q.trim())state.type="all";render();};
+  sel.onchange=()=>{state.job=sel.value;render();};
+  render();
  }
  Promise.all([fetch('weapon.json').then(r=>r.json()).catch(()=>[]),fetch('droplist_new.json').then(r=>r.json()).catch(()=>({}))]).then(([w,d])=>setup("weapon",Array.isArray(w)?w:[],d||{}));
  Promise.all([fetch('armor.json').then(r=>r.json()).catch(()=>[]),fetch('droplist_new.json').then(r=>r.json()).catch(()=>({}))]).then(([a,d])=>setup("armor",Array.isArray(a)?a:[],d||{}));
